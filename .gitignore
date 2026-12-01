@@ -1,0 +1,49 @@
+# ==========================================
+# IBM Engineering Systems Design Rhapsody
+# ==========================================
+
+# --- Espaces de travail & Vues locales ---
+*.rpw
+*.rpwx
+
+# --- Fichiers temporaires, sauvegardes & caches ---
+*.save
+*.ehl
+*.bak
+*.lock
+tmp*
+filesTable.dat
+
+# --- Journaux & Logs ---
+*.log
+atg.log
+rtc.log
+Roundtrip.log
+SilentMode_*.log
+
+# --- Modules complémentaires (ATG, etc.) ---
+*_ATG/
+
+# --- Code généré & Artefacts de compilation ---
+# Dossier personnalisé de votre projet
+CodesGeneres/
+
+# Noms de composants / configs par défaut dans Rhapsody
+**/DefaultComponent/
+**/DefaultConfig/
+**/ModeAnimation/
+**/Animate/
+**/Debug/
+**/Release/
+
+# Fichiers de build & métadonnées du générateur de code
+*.cg_info
+*.mak
+*.obj
+*.o
+*.exe
+*.ilk
+*.pdb
+*.dll
+*.lib
+*.a
