@@ -242,8 +242,8 @@
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.1.2026::16:56:28</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.1.2026::16:56:28</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.7.2026::8:32:46</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.7.2026::8:37:53</_modifiedTime>
 			<_lastID type="a">2</_lastID>
 			<_UserColors type="w">
 				<IRPYRawContainer type="e">
@@ -283,7 +283,7 @@
 				<IRPYRawContainer type="e">
 					<IMultiplicityItem type="e">
 						<_name type="a">1</_name>
-						<_count type="a">4</_count>
+						<_count type="a">10</_count>
 					</IMultiplicityItem>
 					
 					<IMultiplicityItem type="e">
@@ -624,8 +624,8 @@
 				</IRPYRawContainer>
 			</Stereotypes>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.1.2026::16:55:33</_modifiedTime>
-			<_lastModifiedTime type="a">12.1.2026::16:55:33</_lastModifiedTime>
+			<_modifiedTime type="a">12.7.2026::8:21:51</_modifiedTime>
+			<_lastModifiedTime type="a">12.7.2026::8:21:51</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -1176,7 +1176,10 @@
 			<m_displayOption type="a">All</m_displayOption>
 			<m_bShowInherited type="a">0</m_bShowInherited>
 			<m_bOrdered type="a">0</m_bOrdered>
-			<_itemValueOfFontPropertiesMapCount type="a">2</_itemValueOfFontPropertiesMapCount>
+			<_itemValueOfFontPropertiesMapCount type="a">5</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
 			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
 			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
 		</CGICompartment>
@@ -1186,7 +1189,8 @@
 			<m_displayOption type="a">All</m_displayOption>
 			<m_bShowInherited type="a">0</m_bShowInherited>
 			<m_bOrdered type="a">0</m_bOrdered>
-			<_itemValueOfFontPropertiesMapCount type="a">6</_itemValueOfFontPropertiesMapCount>
+			<_itemValueOfFontPropertiesMapCount type="a">7</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
 			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
 			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
 			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
@@ -2294,8 +2298,8 @@
 			</_properties>
 			<_name type="a">IHM</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.1.2026::16:56:16</_modifiedTime>
-			<_lastModifiedTime type="a">12.1.2026::16:56:16</_lastModifiedTime>
+			<_modifiedTime type="a">12.7.2026::8:38:44</_modifiedTime>
+			<_lastModifiedTime type="a">12.7.2026::8:38:44</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -2340,7 +2344,7 @@
 			</m_name>
 			<m_drawBehavior type="a">0</m_drawBehavior>
 			<m_bIsPreferencesInitialized type="a">0</m_bIsPreferencesInitialized>
-			<elementList type="a">5</elementList>
+			<elementList type="a">6</elementList>
 			
 			<m_access type="a">'Z'</m_access>
 			<m_modified type="a">'N'</m_modified>
@@ -2357,7 +2361,8 @@
 				<value>GUID edd97745-1211-40cf-9f23-78f70fccd134</value>
 				<value>GUID cacbc532-8a9c-4b39-8883-fb1af1270eb4</value>
 				<value>GUID 31336514-9eb6-42ae-a0e3-b2d423b22185</value>
-				<value>GUID e9325832-edb9-4d91-915e-275a5e8143fb</value>
+				<value>GUID bf35edcd-5fdd-4155-81b7-91e61444cbe3</value>
+				<value>GUID 7a1e2ed8-eb03-48d3-9042-c4256c50d6cd</value>
 			</AggregatesList>
 		</CGIClassChart>
 		<CGIBox type="e">
@@ -2485,6 +2490,20 @@
 										</Properties>
 									</IPropertyMetaclass>
 									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">ValueProperty</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">ShowName</_Name>
+													<_Value type="a">BoundElementFullPath</_Value>
+													<_Type type="a">Enum</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
 								</IRPYRawContainer>
 							</Metaclasses>
 						</IPropertySubject>
@@ -2506,7 +2525,7 @@
 			<m_pParent type="s">GUID bf5b3a8b-c03d-41d2-bddd-8a999dc22271</m_pParent>
 			<m_name type="p">
 				<CGIText type="e">
-					<m_str type="a">contact</m_str>
+					<m_str type="a">_TEST.SysEclairage[0].it1.contact</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -2521,8 +2540,8 @@
 					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_name>
-			<m_drawBehavior type="a">2048</m_drawBehavior>
-			<m_transform type="a">0.000485531 0 0 0.00043576 89 159.485 </m_transform>
+			<m_drawBehavior type="a">1024</m_drawBehavior>
+			<m_transform type="a">0.000485531 0 0 0.00043576 148 159.485 </m_transform>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
 			<m_polygon type="a">4 0 -1114  0 113628  102980 113628  102980 -1114  </m_polygon>
 			<m_nNameFormat type="a">0</m_nNameFormat>
@@ -2596,6 +2615,20 @@
 										</Properties>
 									</IPropertyMetaclass>
 									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">ValueProperty</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">ShowName</_Name>
+													<_Value type="a">BoundElementFullPath</_Value>
+													<_Type type="a">Enum</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
 								</IRPYRawContainer>
 							</Metaclasses>
 						</IPropertySubject>
@@ -2617,7 +2650,7 @@
 			<m_pParent type="s">GUID bf5b3a8b-c03d-41d2-bddd-8a999dc22271</m_pParent>
 			<m_name type="p">
 				<CGIText type="e">
-					<m_str type="a">lumiere</m_str>
+					<m_str type="a">_TEST.SysEclairage[0].L1.lumiere</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -2632,8 +2665,8 @@
 					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_name>
-			<m_drawBehavior type="a">2048</m_drawBehavior>
-			<m_transform type="a">0.000485531 0 0 0.00043576 221 159.485 </m_transform>
+			<m_drawBehavior type="a">1024</m_drawBehavior>
+			<m_transform type="a">0.000485531 0 0 0.00043576 418 163.485 </m_transform>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
 			<m_polygon type="a">4 0 -1114  0 113628  102980 113628  102980 -1114  </m_polygon>
 			<m_nNameFormat type="a">0</m_nNameFormat>
@@ -2663,7 +2696,7 @@
 			</m_PartsArray>
 		</CGIActiveX>
 		<CGIActiveX type="e">
-			<_id type="a">GUID e9325832-edb9-4d91-915e-275a5e8143fb</_id>
+			<_id type="a">GUID bf35edcd-5fdd-4155-81b7-91e61444cbe3</_id>
 			<_properties type="p"><IPropertyContainer type="e">
 				<Subjects type="c">
 					<IRPYRawContainer type="e">
@@ -2689,18 +2722,85 @@
 							</Metaclasses>
 						</IPropertySubject>
 						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">221</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAttribute</_hm2Class>
+					<_hsubsystem type="a">_TEST</_hsubsystem>
+					<_hclass type="a">Controleur</_hclass>
+					<_hname type="a">facture</_hname>
+					<_hid type="a">GUID a9e0cc62-a394-4df3-a919-7fcb236abb8f</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID bf5b3a8b-c03d-41d2-bddd-8a999dc22271</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">_TEST.SysEclairage[0].ctrl.facture</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">1024</m_drawBehavior>
+			<m_transform type="a">0.00157312 0 0 0.000278887 110 363.311 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_polygon type="a">4 0 -1114  0 113628  102980 113628  102980 -1114  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<m_csModelObjPath type="a">_TEST.SysEclairage[0].ctrl.facture</m_csModelObjPath>
+			<m_csName type="a">digitaldisplay_2</m_csName>
+			<m_PartsArray type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IPart</_hm2Class>
+							<_hsubsystem type="a">_TEST</_hsubsystem>
+							<_hclass type="a">SysEclairage</_hclass>
+							<_hname type="a">ctrl</_hname>
+							<_hid type="a">GUID 3292a113-48eb-46d8-8d9e-a86ff7760aed</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hsubsystem type="a">_TEST</_hsubsystem>
+							<_hname type="a">SysEclairage</_hname>
+							<_hid type="a">GUID 809c5d73-6500-4b3a-9b00-1158d0dde104</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</m_PartsArray>
+		</CGIActiveX>
+		<CGIActiveX type="e">
+			<_id type="a">GUID 7a1e2ed8-eb03-48d3-9042-c4256c50d6cd</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
 						<IPropertySubject type="e">
-							<_Name type="a">PanelDiagram</_Name>
+							<_Name type="a">Format</_Name>
 							<Metaclasses type="c">
 								<IRPYRawContainer type="e">
 									<IPropertyMetaclass type="e">
-										<_Name type="a">ValueProperty</_Name>
+										<_Name type="a">DigitalDisplay</_Name>
 										<Properties type="c">
 											<IRPYRawContainer type="e">
 												<IProperty type="e">
-													<_Name type="a">ShowName</_Name>
-													<_Value type="a">BoundElement</_Value>
-													<_Type type="a">Enum</_Type>
+													<_Name type="a">ActiveXProperties@Child.ActiveXControl</_Name>
+													<_Value type="a">BackColor;16777215;DisplayedString;;Style;4;</_Value>
+													<_Type type="a">String</_Type>
 												</IProperty>
 												
 											</IRPYRawContainer>
@@ -2720,15 +2820,15 @@
 				<IHandle type="e">
 					<_hm2Class type="a">IAttribute</_hm2Class>
 					<_hsubsystem type="a">_TEST</_hsubsystem>
-					<_hclass type="a">Ecran</_hclass>
-					<_hname type="a">valeur_ecran</_hname>
-					<_hid type="a">GUID 9cfa8aa1-7ba7-452b-a922-5e699f9ed52e</_hid>
+					<_hclass type="a">Controleur</_hclass>
+					<_hname type="a">compteur</_hname>
+					<_hid type="a">GUID 2f4acda0-a048-461c-84d0-dfbc3b7170dc</_hid>
 				</IHandle>
 			</m_pModelObject>
 			<m_pParent type="s">GUID bf5b3a8b-c03d-41d2-bddd-8a999dc22271</m_pParent>
 			<m_name type="p">
 				<CGIText type="e">
-					<m_str type="a">valeur_ecran</m_str>
+					<m_str type="a">_TEST.SysEclairage[0].ctrl.compteur</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -2743,14 +2843,14 @@
 					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_name>
-			<m_drawBehavior type="a">2048</m_drawBehavior>
-			<m_transform type="a">0.00178675 0 0 0.000261456 94 248.291 </m_transform>
+			<m_drawBehavior type="a">1024</m_drawBehavior>
+			<m_transform type="a">0.00157312 0 0 0.000278887 120 271.311 </m_transform>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
 			<m_polygon type="a">4 0 -1114  0 113628  102980 113628  102980 -1114  </m_polygon>
 			<m_nNameFormat type="a">0</m_nNameFormat>
 			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
-			<m_csModelObjPath type="a">_TEST.SysEclairage[0].aff1.valeur_ecran</m_csModelObjPath>
-			<m_csName type="a">digitaldisplay_0</m_csName>
+			<m_csModelObjPath type="a">_TEST.SysEclairage[0].ctrl.compteur</m_csModelObjPath>
+			<m_csName type="a">digitaldisplay_2</m_csName>
 			<m_PartsArray type="c">
 				<IRPYRawContainer type="e">
 					
@@ -2758,8 +2858,8 @@
 							<_hm2Class type="a">IPart</_hm2Class>
 							<_hsubsystem type="a">_TEST</_hsubsystem>
 							<_hclass type="a">SysEclairage</_hclass>
-							<_hname type="a">aff1</_hname>
-							<_hid type="a">GUID 5124d357-10d2-4ab7-ac7e-4cb531aea74f</_hid>
+							<_hname type="a">ctrl</_hname>
+							<_hid type="a">GUID 3292a113-48eb-46d8-8d9e-a86ff7760aed</_hid>
 						</IHandle>
 					
 					
