@@ -12,10 +12,10 @@
 			<_id type="a">GUID 1bc2ecce-faf7-4840-947b-5cbf239309a2</_id>
 			<_myState type="a">8192</_myState>
 			<_name type="a">_TEST</_name>
-			<_modifiedTimeWeak type="a">12.7.2026::10:32:13</_modifiedTimeWeak>
+			<_modifiedTimeWeak type="a">12.7.2026::11:9:11</_modifiedTimeWeak>
 			<_modifiedTime type="a">12.7.2026::10:59:1</_modifiedTime>
 			<_lastID type="a">17</_lastID>
-			<weakCGTime type="a">12.7.2026::10:32:13</weakCGTime>
+			<weakCGTime type="a">12.7.2026::11:9:11</weakCGTime>
 			<strongCGTime type="a">11.23.2020::23:26:16</strongCGTime>
 			<_defaultComposite type="s">GUID e830e028-6235-4350-8767-f4b1ef4ceb87</_defaultComposite>
 			<_eventsBaseID type="a">21401</_eventsBaseID>
@@ -71,7 +71,7 @@
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.7.2026::10:58:4</_modifiedTimeWeak>
+			<_modifiedTimeWeak type="a">12.7.2026::11:9:11</_modifiedTimeWeak>
 			<_theMainDiagram type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IDiagram</_hm2Class>
@@ -81,7 +81,7 @@
 			</_theMainDiagram>
 			<_modifiedTime type="a">12.7.2026::10:58:4</_modifiedTime>
 			<_lastID type="a">1</_lastID>
-			<weakCGTime type="a">12.7.2026::10:58:4</weakCGTime>
+			<weakCGTime type="a">12.7.2026::11:9:11</weakCGTime>
 			<strongCGTime type="a">12.1.2026::13:49:54</strongCGTime>
 			<_itsStateChart type="r">
 				<IHandle type="e">
@@ -341,7 +341,7 @@
 			</Stereotypes>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
 			<_modifiedTime type="a">12.7.2026::10:58:6</_modifiedTime>
-			<_lastModifiedTime type="a">12.7.2026::10:58:6</_lastModifiedTime>
+			<_lastModifiedTime type="a">12.7.2026::11:9:11</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -1654,9 +1654,9 @@
 					<m_position type="a">4 -8 -11  116 -11  116 5  -8 5  </m_position>
 					<m_nIdent type="a">0</m_nIdent>
 					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_transform type="a">1 0 0 1 939 298 </m_transform>
-					<m_nHorizontalSpacing type="a">69</m_nHorizontalSpacing>
-					<m_nVerticalSpacing type="a">52</m_nVerticalSpacing>
+					<m_transform type="a">1 0 0 1 961 269 </m_transform>
+					<m_nHorizontalSpacing type="a">91</m_nHorizontalSpacing>
+					<m_nVerticalSpacing type="a">23</m_nVerticalSpacing>
 					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_name>
@@ -6705,7 +6705,7 @@
 			<_exitAction type="p"><IAction type="e">
 				<_id type="a">GUID 2446d658-e324-4986-a1e3-b681cc6bc6b8</_id>
 				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-				<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 				<_body type="a">OUT_PORT(proxy_controleur)-&gt;afficher(facture,compteur);</_body>
 			</IAction>
 			</_exitAction>
@@ -7695,7 +7695,7 @@ couleur = arg_couleur;</_bodyData>
 			<_myState type="a">8192</_myState>
 			<_name type="a">arg_puissance</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_typeOf type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IType</_hm2Class>
@@ -7712,7 +7712,7 @@ couleur = arg_couleur;</_bodyData>
 			<_myState type="a">8192</_myState>
 			<_name type="a">arg_couleur</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_typeOf type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IType</_hm2Class>
@@ -9400,7 +9400,7 @@ setCapt_puissance(0);</_body>
 			<_id type="a">GUID 781f0843-90a1-4ae6-84b8-c27f53b23ec7</_id>
 			<_myState type="a">8192</_myState>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
@@ -9417,7 +9417,7 @@ setCapt_puissance(0);</_body>
 			<_id type="a">GUID 0d8140a3-a8d5-4e37-86e6-b692fd3e68dd</_id>
 			<_myState type="a">8192</_myState>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
@@ -9434,7 +9434,7 @@ setCapt_puissance(0);</_body>
 			<_id type="a">GUID d8884ccb-ce2a-4eea-9ce0-3cb1cf9c0dc3</_id>
 			<_myState type="a">8192</_myState>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
@@ -9451,7 +9451,7 @@ setCapt_puissance(0);</_body>
 			<_id type="a">GUID 40128bbe-6321-4c6c-b88d-5dc55a1045cd</_id>
 			<_myState type="a">8192</_myState>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
@@ -9579,7 +9579,7 @@ setCapt_puissance(0);</_body>
 			<_classModifier type="a">Unspecified</_classModifier>
 			<_defNumber type="a">2</_defNumber>
 			<_version type="a">12.7.2026::10:45:24</_version>
-			<_baseVersion type="a">1.1.1970::1:0:0</_baseVersion>
+			<_baseVersion type="a">1.2.1990::0:0:0</_baseVersion>
 			<_diagram type="s">GUID 05345d07-ecec-4da8-a49d-d073282846a1</_diagram>
 			<AggregatesList type="e">
 				<value>GUID c5e394a6-96c9-47fb-b59a-56ad8d680c40</value>
@@ -9678,7 +9678,7 @@ setCapt_puissance(0);</_body>
 		<ILabel type="e">
 			<_id type="a">GUID 44ee23d8-c3c6-43cd-8ee1-65b392c20494</_id>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_itsTrigger>NULL</_itsTrigger>
 			<_itsGuard>NULL</_itsGuard>
 			<_itsAction>NULL</_itsAction>
@@ -9700,7 +9700,7 @@ setCapt_puissance(0);</_body>
 		<ILabel type="e">
 			<_id type="a">GUID 55723ae6-16ce-476d-b8d0-05ff9531c2ab</_id>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_itsTrigger>NULL</_itsTrigger>
 			<_itsGuard>NULL</_itsGuard>
 			<_itsAction>NULL</_itsAction>
@@ -10565,7 +10565,7 @@ setCapt_puissance(0);</_body>
 			<_myState type="a">8192</_myState>
 			<_name type="a">chCapt_puissance_L1</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
@@ -10577,7 +10577,7 @@ setCapt_puissance(0);</_body>
 			<_myState type="a">8192</_myState>
 			<_name type="a">chCapt_puissance_L2</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
@@ -10589,7 +10589,7 @@ setCapt_puissance(0);</_body>
 			<_myState type="a">8192</_myState>
 			<_name type="a">chEntree_L2</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
@@ -10601,7 +10601,7 @@ setCapt_puissance(0);</_body>
 			<_myState type="a">8192</_myState>
 			<_name type="a">chEntree_L1</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
