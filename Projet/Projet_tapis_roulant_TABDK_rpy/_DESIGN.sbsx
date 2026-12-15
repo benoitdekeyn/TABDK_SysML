@@ -12,10 +12,10 @@
 			<_id type="a">GUID 1bc2ecce-faf7-4840-947b-5cbf239309a2</_id>
 			<_myState type="a">8192</_myState>
 			<_name type="a">_DESIGN</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:46:52</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:46:52</_modifiedTime>
-			<_lastID type="a">23</_lastID>
-			<weakCGTime type="a">12.15.2026::14:46:52</weakCGTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:22:38</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:59:41</_modifiedTime>
+			<_lastID type="a">26</_lastID>
+			<weakCGTime type="a">12.15.2026::15:22:38</weakCGTime>
 			<strongCGTime type="a">12.2.2025::8:38:57</strongCGTime>
 			<_defaultComposite type="s">GUID e830e028-6235-4350-8767-f4b1ef4ceb87</_defaultComposite>
 			<_eventsBaseID type="a">15001</_eventsBaseID>
@@ -30,9 +30,13 @@
 				<value>GUID 45ea73c0-43ee-4ba3-8baf-57da752edd87</value>
 				<value>GUID 511596d5-bf1e-4777-a9e8-3a2d1551288d</value>
 				<value>GUID 7c5f2247-406f-4a4c-b409-e4bcc8f231fa</value>
+				<value>GUID fa3e3dff-d720-42bd-b66c-07e1740995d5</value>
 				<value>GUID 5771a1d7-2c62-42cc-8afe-a162b0b86b5e</value>
 				<value>GUID 6ca1547f-594a-41fd-9bd3-42cd0f2a4c72</value>
 				<value>GUID a2ee770c-db33-4210-8988-3d48bc0582aa</value>
+				<value>GUID 400309fd-a8c9-4b63-8cbb-9a05572c3f36</value>
+				<value>GUID 646526fc-bed4-441f-9c36-ab0c1ad174b1</value>
+				<value>GUID 42c8b915-8c5e-41fb-86c9-7132e691ba4d</value>
 				<value>GUID 1bb071e9-bd33-4cae-bc44-03b25775294a</value>
 				<value>GUID b02bd438-80aa-4ae3-a22c-2fdbe04ae2c9</value>
 			</AggregatesList>
@@ -98,7 +102,7 @@
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:29:37</_modifiedTimeWeak>
+			<_modifiedTimeWeak type="a">12.15.2026::14:55:3</_modifiedTimeWeak>
 			<_theMainDiagram type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IDiagram</_hm2Class>
@@ -106,9 +110,9 @@
 					<_hid type="a">GUID 4903a4bc-edca-4525-a9ce-d72b31d19091</_hid>
 				</IHandle>
 			</_theMainDiagram>
-			<_modifiedTime type="a">12.15.2026::14:29:37</_modifiedTime>
-			<_lastID type="a">30</_lastID>
-			<weakCGTime type="a">12.15.2026::14:29:37</weakCGTime>
+			<_modifiedTime type="a">12.15.2026::14:55:3</_modifiedTime>
+			<_lastID type="a">32</_lastID>
+			<weakCGTime type="a">12.15.2026::14:55:3</weakCGTime>
 			<strongCGTime type="a">12.5.2025::1:3:28</strongCGTime>
 			<_itsStateChart type="r">
 				<IHandle type="e">
@@ -118,6 +122,7 @@
 			</_itsStateChart>
 			<_classModifier type="a">Unspecified</_classModifier>
 			<AggregatesList type="e">
+				<value>GUID 80538c26-3648-4166-848c-c81b2f2ea052</value>
 				<value>GUID 3c81fbea-64d6-4d28-a3ea-6928016d8915</value>
 				<value>GUID cdffbc46-6dbc-4c51-8e36-91b50b410d3a</value>
 				<value>GUID 0813ba12-9318-4561-94c1-556f066e166d</value>
@@ -135,6 +140,38 @@
 				<value>GUID 1563a8d1-12e9-4316-b858-16769cbc5fe6</value>
 			</AggregatesList>
 		</IClass>
+		<IPort type="e">
+			<_id type="a">GUID 80538c26-3648-4166-848c-c81b2f2ea052</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">p_maq_reel</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::PortsAndFlows</_hsubsystem>
+							<_hname type="a">proxyPort</_hname>
+							<_hid type="a">GUID b04e5e63-f5d7-4e3d-8000-2e07f5be4e8a</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.15.2026::14:55:3</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::14:55:3</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 45ea73c0-43ee-4ba3-8baf-57da752edd87</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_behavioral type="a">1</_behavioral>
+		</IPort>
 		<IPrimitiveOperation type="e">
 			<_id type="a">GUID 3c81fbea-64d6-4d28-a3ea-6928016d8915</_id>
 			<_myState type="a">8192</_myState>
@@ -1735,7 +1772,7 @@ return capteurs;</_bodyData>
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:47:25</_modifiedTimeWeak>
+			<_modifiedTimeWeak type="a">12.15.2026::15:55:5</_modifiedTimeWeak>
 			<_theMainDiagram type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IDiagram</_hm2Class>
@@ -1743,9 +1780,9 @@ return capteurs;</_bodyData>
 					<_hid type="a">GUID 4903a4bc-edca-4525-a9ce-d72b31d19091</_hid>
 				</IHandle>
 			</_theMainDiagram>
-			<_modifiedTime type="a">12.15.2026::14:47:25</_modifiedTime>
+			<_modifiedTime type="a">12.15.2026::15:55:5</_modifiedTime>
 			<_lastID type="a">1</_lastID>
-			<weakCGTime type="a">12.15.2026::14:47:25</weakCGTime>
+			<weakCGTime type="a">12.15.2026::15:55:5</weakCGTime>
 			<strongCGTime type="a">12.1.2025::17:18:28</strongCGTime>
 			<_itsStateChart type="r">
 				<IHandle type="e">
@@ -1759,8 +1796,7 @@ return capteurs;</_bodyData>
 				<value>GUID 48e6d316-4144-4251-968f-f1a647e7b0df</value>
 				<value>GUID 873ac939-286e-4531-a650-1a80be2da3de</value>
 				<value>GUID f839c461-c84b-4289-8d55-64ced0b0f722</value>
-				<value>GUID 558c63c3-f882-43d0-8448-8b4ff18a63d2</value>
-				<value>GUID 806beea0-ea9a-426d-b759-abe2fb14e4ca</value>
+				<value>GUID 302dc809-e4bc-43dd-9b5a-f47acc45b6b7</value>
 			</AggregatesList>
 		</IClass>
 		<IStructureDiagram type="e">
@@ -2116,8 +2152,8 @@ return capteurs;</_bodyData>
 				</IRPYRawContainer>
 			</Stereotypes>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:47:26</_modifiedTime>
-			<_lastModifiedTime type="a">12.15.2026::14:47:26</_lastModifiedTime>
+			<_modifiedTime type="a">12.15.2026::16:4:19</_modifiedTime>
+			<_lastModifiedTime type="a">12.15.2026::16:4:19</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -2160,7 +2196,7 @@ return capteurs;</_bodyData>
 			</m_name>
 			<m_drawBehavior type="a">0</m_drawBehavior>
 			<m_bIsPreferencesInitialized type="a">0</m_bIsPreferencesInitialized>
-			<elementList type="a">15</elementList>
+			<elementList type="a">13</elementList>
 			
 			<m_access type="a">'Z'</m_access>
 			<m_modified type="a">'N'</m_modified>
@@ -2181,13 +2217,11 @@ return capteurs;</_bodyData>
 				<value>GUID 41fd997e-30ee-4cfb-9c8a-d545e1b9037f</value>
 				<value>GUID 73a41d87-0914-49ed-baab-dfc2532aea4d</value>
 				<value>GUID f66460ac-c400-411e-a2ee-c83a7c7f2b97</value>
-				<value>GUID c941cd1b-8a33-46ca-9896-0690aacefbff</value>
 				<value>GUID 5d704ac5-65a7-4986-ac11-43cd6f532480</value>
-				<value>GUID 83b81ee1-06f2-4d1a-8217-8876fa2c613f</value>
-				<value>GUID 8185e531-c591-43d1-af51-ff6f789ec086</value>
-				<value>GUID 4dc2f815-12e3-42fa-9cb8-227d08b2cd79</value>
-				<value>GUID d213b716-5d91-414f-844c-215bbb0daa2a</value>
-				<value>GUID f0626f7b-2d85-41f1-bd0a-9a25053abf71</value>
+				<value>GUID 7d88ded8-53e3-4697-9b64-526a0fff932f</value>
+				<value>GUID d7956395-3bf3-43bf-aeff-5981b643cef0</value>
+				<value>GUID 8e1c0c01-b001-4761-8f4c-eedb6c2a82c0</value>
+				<value>GUID 7df5c650-5e93-4719-9356-15be146a99be</value>
 			</AggregatesList>
 		</CGIClassChart>
 		<CGIClass type="e">
@@ -2924,7 +2958,7 @@ return capteurs;</_bodyData>
 				</CGIText>
 			</m_name>
 			<m_drawBehavior type="a">8</m_drawBehavior>
-			<m_transform type="a">0 4.28245 -4.34016 0 1228.27 1007.67 </m_transform>
+			<m_transform type="a">0 4.28245 -4.34016 0 1228.27 729.311 </m_transform>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
 			<m_AdditionalLabel type="p">
 				<CGIText type="e">
@@ -3039,7 +3073,7 @@ return capteurs;</_bodyData>
 					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_rpn>
-			<m_arrow type="a">2 1144 354  1144 305  </m_arrow>
+			<m_arrow type="a">2 1144 354  1144 240  </m_arrow>
 			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
 			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
 			<m_line_style type="a">2</m_line_style>
@@ -3111,143 +3145,6 @@ return capteurs;</_bodyData>
 				</CGIText>
 			</m_targetMultiplicity>
 		</CGIObjectLink>
-		<CGIPortConnector type="e">
-			<_id type="a">GUID c941cd1b-8a33-46ca-9896-0690aacefbff</_id>
-			<_properties type="p"><IPropertyContainer type="e">
-				<Subjects type="c">
-					<IRPYRawContainer type="e">
-						<IPropertySubject type="e">
-							<_Name type="a">ObjectModelGe</_Name>
-							<Metaclasses type="c">
-								<IRPYRawContainer type="e">
-									<IPropertyMetaclass type="e">
-										<_Name type="a">SysMLPort</_Name>
-										<Properties type="c">
-											<IRPYRawContainer type="e">
-												<IProperty type="e">
-													<_Name type="a">ShowName</_Name>
-													<_Value type="a">NameAndType</_Value>
-													<_Type type="a">Enum</_Type>
-													<_ExtraTypeInfo type="a">Name,NameAndType,Type,Label,None</_ExtraTypeInfo>
-												</IProperty>
-												
-											</IRPYRawContainer>
-										</Properties>
-									</IPropertyMetaclass>
-									
-									<IPropertyMetaclass type="e">
-										<_Name type="a">flowPort</_Name>
-										<Properties type="c">
-											<IRPYRawContainer type="e">
-												<IProperty type="e">
-													<_Name type="a">ShowName</_Name>
-													<_Value type="a">NameAndType</_Value>
-													<_Type type="a">Enum</_Type>
-													<_ExtraTypeInfo type="a">Name,NameAndType,Type,Label,None</_ExtraTypeInfo>
-												</IProperty>
-												
-											</IRPYRawContainer>
-										</Properties>
-									</IPropertyMetaclass>
-									
-								</IRPYRawContainer>
-							</Metaclasses>
-						</IPropertySubject>
-						
-					</IRPYRawContainer>
-				</Subjects>
-			</IPropertyContainer>
-			</_properties>
-			<m_type type="a">201</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ISysMLPort</_hm2Class>
-					<_hid type="a">GUID cc5a79ed-657d-4b4a-9c15-efca7d6937b7</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s">GUID 594041e2-dfd9-423b-bc21-ab281030c471</m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_str type="a">mava</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nVerticalSpacing type="a">-19</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">0</m_drawBehavior>
-			<m_transform type="a">-1.44351e-05 -4.28245 4.34016 -1.42432e-05 -169.266 1250.48 </m_transform>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_AdditionalLabel type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nVerticalSpacing type="a">-29</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_AdditionalLabel>
-			<m_position type="a">4 0 0  0 73  68 73  68 0  </m_position>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_SubType type="a">0</m_SubType>
-			<m_providedInterfaceLabel type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nHorizontalSpacing type="a">67</m_nHorizontalSpacing>
-					<m_nVerticalSpacing type="a">-25</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_providedInterfaceLabel>
-			<m_requiredInterfaceLabel type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nHorizontalSpacing type="a">-67</m_nHorizontalSpacing>
-					<m_nVerticalSpacing type="a">-25</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_requiredInterfaceLabel>
-		</CGIPortConnector>
 		<CGIObjectInstance type="e">
 			<_id type="a">GUID 5d704ac5-65a7-4986-ac11-43cd6f532480</_id>
 			<m_type type="a">111</m_type>
@@ -3348,7 +3245,7 @@ return capteurs;</_bodyData>
 			<m_bOrdered type="a">0</m_bOrdered>
 		</CGICompartment>
 		<CGIPortConnector type="e">
-			<_id type="a">GUID 83b81ee1-06f2-4d1a-8217-8876fa2c613f</_id>
+			<_id type="a">GUID 7d88ded8-53e3-4697-9b64-526a0fff932f</_id>
 			<_properties type="p"><IPropertyContainer type="e">
 				<Subjects type="c">
 					<IRPYRawContainer type="e">
@@ -3357,7 +3254,7 @@ return capteurs;</_bodyData>
 							<Metaclasses type="c">
 								<IRPYRawContainer type="e">
 									<IPropertyMetaclass type="e">
-										<_Name type="a">SysMLPort</_Name>
+										<_Name type="a">Port</_Name>
 										<Properties type="c">
 											<IRPYRawContainer type="e">
 												<IProperty type="e">
@@ -3372,7 +3269,7 @@ return capteurs;</_bodyData>
 									</IPropertyMetaclass>
 									
 									<IPropertyMetaclass type="e">
-										<_Name type="a">flowPort</_Name>
+										<_Name type="a">proxyPort</_Name>
 										<Properties type="c">
 											<IRPYRawContainer type="e">
 												<IProperty type="e">
@@ -3394,17 +3291,17 @@ return capteurs;</_bodyData>
 				</Subjects>
 			</IPropertyContainer>
 			</_properties>
-			<m_type type="a">201</m_type>
+			<m_type type="a">57</m_type>
 			<m_pModelObject type="r">
 				<IHandle type="e">
-					<_hm2Class type="a">ISysMLPort</_hm2Class>
-					<_hid type="a">GUID 318230e3-a2a9-4c5a-90ca-a552f3e2a7e8</_hid>
+					<_hm2Class type="a">IPort</_hm2Class>
+					<_hid type="a">GUID 80538c26-3648-4166-848c-c81b2f2ea052</_hid>
 				</IHandle>
 			</m_pModelObject>
-			<m_pParent type="s">GUID 5d704ac5-65a7-4986-ac11-43cd6f532480</m_pParent>
+			<m_pParent type="s">GUID 6f6a1ac9-835d-465a-b0de-96042ef2401d</m_pParent>
 			<m_name type="p">
 				<CGIText type="e">
-					<m_str type="a">mava</m_str>
+					<m_str type="a">p_maq_reel</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -3420,8 +3317,8 @@ return capteurs;</_bodyData>
 					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_name>
-			<m_drawBehavior type="a">0</m_drawBehavior>
-			<m_transform type="a">-1.43177e-05 -9.84211 4.30488 -3.27342e-05 -167.89 1023.58 </m_transform>
+			<m_drawBehavior type="a">8</m_drawBehavior>
+			<m_transform type="a">-1.83446e-05 -9.84213 5.51563 -3.27343e-05 -215.109 1112.16 </m_transform>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
 			<m_AdditionalLabel type="p">
 				<CGIText type="e">
@@ -3436,7 +3333,7 @@ return capteurs;</_bodyData>
 					<m_position type="a">1 0 0  </m_position>
 					<m_nIdent type="a">0</m_nIdent>
 					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nVerticalSpacing type="a">-29</m_nVerticalSpacing>
+					<m_nVerticalSpacing type="a">-31</m_nVerticalSpacing>
 					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_AdditionalLabel>
@@ -3449,6 +3346,7 @@ return capteurs;</_bodyData>
 			<m_SubType type="a">0</m_SubType>
 			<m_providedInterfaceLabel type="p">
 				<CGIText type="e">
+					<m_str type="a">IB_Maquette_IO</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -3484,131 +3382,8 @@ return capteurs;</_bodyData>
 				</CGIText>
 			</m_requiredInterfaceLabel>
 		</CGIPortConnector>
-		<CGIObjectLink type="e">
-			<_id type="a">GUID 8185e531-c591-43d1-af51-ff6f789ec086</_id>
-			<m_type type="a">80</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">IObjectLink</_hm2Class>
-					<_hid type="a">GUID 558c63c3-f882-43d0-8448-8b4ff18a63d2</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s"></m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_str type="a">connector</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">4096</m_drawBehavior>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_pSource type="s">GUID c941cd1b-8a33-46ca-9896-0690aacefbff</m_pSource>
-			<m_sourceType type="a">'F'</m_sourceType>
-			<m_pTarget type="s">GUID 83b81ee1-06f2-4d1a-8217-8876fa2c613f</m_pTarget>
-			<m_targetType type="a">'T'</m_targetType>
-			<m_direction type="a">' '</m_direction>
-			<m_rpn type="p">
-				<CGIText type="e">
-					<m_str type="a">itsMaquetteTapis_itsControleurTapis</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_rpn>
-			<m_arrow type="a">2 760 298  760 499  </m_arrow>
-			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
-			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
-			<m_line_style type="a">2</m_line_style>
-			<m_SourcePort type="a">32 33 </m_SourcePort>
-			<m_TargetPort type="a">32 33 </m_TargetPort>
-			<m_bShowSourceMultiplicity type="a">0</m_bShowSourceMultiplicity>
-			<m_bShowSourceRole type="a">0</m_bShowSourceRole>
-			<m_bShowTargetMultiplicity type="a">0</m_bShowTargetMultiplicity>
-			<m_bShowTargetRole type="a">0</m_bShowTargetRole>
-			<m_bShowLinkName type="a">0</m_bShowLinkName>
-			<m_sourceRole type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">2</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-				</CGIText>
-			</m_sourceRole>
-			<m_targetRole type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">3</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-				</CGIText>
-			</m_targetRole>
-			<m_sourceMultiplicity type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">4</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-				</CGIText>
-			</m_sourceMultiplicity>
-			<m_targetMultiplicity type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">5</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-				</CGIText>
-			</m_targetMultiplicity>
-		</CGIObjectLink>
 		<CGIPortConnector type="e">
-			<_id type="a">GUID 4dc2f815-12e3-42fa-9cb8-227d08b2cd79</_id>
+			<_id type="a">GUID d7956395-3bf3-43bf-aeff-5981b643cef0</_id>
 			<_properties type="p"><IPropertyContainer type="e">
 				<Subjects type="c">
 					<IRPYRawContainer type="e">
@@ -3617,7 +3392,7 @@ return capteurs;</_bodyData>
 							<Metaclasses type="c">
 								<IRPYRawContainer type="e">
 									<IPropertyMetaclass type="e">
-										<_Name type="a">SysMLPort</_Name>
+										<_Name type="a">Port</_Name>
 										<Properties type="c">
 											<IRPYRawContainer type="e">
 												<IProperty type="e">
@@ -3632,7 +3407,7 @@ return capteurs;</_bodyData>
 									</IPropertyMetaclass>
 									
 									<IPropertyMetaclass type="e">
-										<_Name type="a">flowPort</_Name>
+										<_Name type="a">proxyPort</_Name>
 										<Properties type="c">
 											<IRPYRawContainer type="e">
 												<IProperty type="e">
@@ -3654,17 +3429,155 @@ return capteurs;</_bodyData>
 				</Subjects>
 			</IPropertyContainer>
 			</_properties>
-			<m_type type="a">201</m_type>
+			<m_type type="a">57</m_type>
 			<m_pModelObject type="r">
 				<IHandle type="e">
-					<_hm2Class type="a">ISysMLPort</_hm2Class>
-					<_hid type="a">GUID b2a424af-b4fa-4ce6-920d-e9be83be69e2</_hid>
+					<_hm2Class type="a">IPort</_hm2Class>
+					<_hid type="a">GUID f754760b-80a6-454e-af01-600bffa74820</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 5d704ac5-65a7-4986-ac11-43cd6f532480</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">p_commande_tapis</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-19</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">8</m_drawBehavior>
+			<m_transform type="a">-0 -9.84211 4.30488 -0 -165.89 1136.05 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-31</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_position type="a">4 0 0  0 73  68 73  68 0  </m_position>
+			<m_pInheritsFrom type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_pInheritsFrom>
+			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
+			<m_SubType type="a">0</m_SubType>
+			<m_providedInterfaceLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nHorizontalSpacing type="a">67</m_nHorizontalSpacing>
+					<m_nVerticalSpacing type="a">-25</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_providedInterfaceLabel>
+			<m_requiredInterfaceLabel type="p">
+				<CGIText type="e">
+					<m_str type="a">IB_Commandes_Tapis</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nHorizontalSpacing type="a">-67</m_nHorizontalSpacing>
+					<m_nVerticalSpacing type="a">-25</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_requiredInterfaceLabel>
+		</CGIPortConnector>
+		<CGIPortConnector type="e">
+			<_id type="a">GUID 8e1c0c01-b001-4761-8f4c-eedb6c2a82c0</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">ObjectModelGe</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Port</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">ShowName</_Name>
+													<_Value type="a">NameAndType</_Value>
+													<_Type type="a">Enum</_Type>
+													<_ExtraTypeInfo type="a">Name,NameAndType,Type,Label,None</_ExtraTypeInfo>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">proxyPort</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">ShowName</_Name>
+													<_Value type="a">NameAndType</_Value>
+													<_Type type="a">Enum</_Type>
+													<_ExtraTypeInfo type="a">Name,NameAndType,Type,Label,None</_ExtraTypeInfo>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">57</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IPort</_hm2Class>
+					<_hid type="a">GUID 3e31e95b-f4fe-4152-99a4-8a83a4503240</_hid>
 				</IHandle>
 			</m_pModelObject>
 			<m_pParent type="s">GUID 594041e2-dfd9-423b-bc21-ab281030c471</m_pParent>
 			<m_name type="p">
 				<CGIText type="e">
-					<m_str type="a">mara</m_str>
+					<m_str type="a">p_commande_tapis</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -3680,8 +3593,8 @@ return capteurs;</_bodyData>
 					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_name>
-			<m_drawBehavior type="a">0</m_drawBehavior>
-			<m_transform type="a">-1.44351e-05 -4.28245 4.34016 -1.42432e-05 -169.266 1002.09 </m_transform>
+			<m_drawBehavior type="a">8</m_drawBehavior>
+			<m_transform type="a">-0 -4.28245 4.34016 -0 -170.025 1184.27 </m_transform>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
 			<m_AdditionalLabel type="p">
 				<CGIText type="e">
@@ -3696,7 +3609,7 @@ return capteurs;</_bodyData>
 					<m_position type="a">1 0 0  </m_position>
 					<m_nIdent type="a">0</m_nIdent>
 					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nVerticalSpacing type="a">-29</m_nVerticalSpacing>
+					<m_nVerticalSpacing type="a">-31</m_nVerticalSpacing>
 					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_AdditionalLabel>
@@ -3709,143 +3622,7 @@ return capteurs;</_bodyData>
 			<m_SubType type="a">0</m_SubType>
 			<m_providedInterfaceLabel type="p">
 				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nHorizontalSpacing type="a">67</m_nHorizontalSpacing>
-					<m_nVerticalSpacing type="a">-25</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_providedInterfaceLabel>
-			<m_requiredInterfaceLabel type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nHorizontalSpacing type="a">-67</m_nHorizontalSpacing>
-					<m_nVerticalSpacing type="a">-25</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_requiredInterfaceLabel>
-		</CGIPortConnector>
-		<CGIPortConnector type="e">
-			<_id type="a">GUID d213b716-5d91-414f-844c-215bbb0daa2a</_id>
-			<_properties type="p"><IPropertyContainer type="e">
-				<Subjects type="c">
-					<IRPYRawContainer type="e">
-						<IPropertySubject type="e">
-							<_Name type="a">ObjectModelGe</_Name>
-							<Metaclasses type="c">
-								<IRPYRawContainer type="e">
-									<IPropertyMetaclass type="e">
-										<_Name type="a">SysMLPort</_Name>
-										<Properties type="c">
-											<IRPYRawContainer type="e">
-												<IProperty type="e">
-													<_Name type="a">ShowName</_Name>
-													<_Value type="a">NameAndType</_Value>
-													<_Type type="a">Enum</_Type>
-													<_ExtraTypeInfo type="a">Name,NameAndType,Type,Label,None</_ExtraTypeInfo>
-												</IProperty>
-												
-											</IRPYRawContainer>
-										</Properties>
-									</IPropertyMetaclass>
-									
-									<IPropertyMetaclass type="e">
-										<_Name type="a">flowPort</_Name>
-										<Properties type="c">
-											<IRPYRawContainer type="e">
-												<IProperty type="e">
-													<_Name type="a">ShowName</_Name>
-													<_Value type="a">NameAndType</_Value>
-													<_Type type="a">Enum</_Type>
-													<_ExtraTypeInfo type="a">Name,NameAndType,Type,Label,None</_ExtraTypeInfo>
-												</IProperty>
-												
-											</IRPYRawContainer>
-										</Properties>
-									</IPropertyMetaclass>
-									
-								</IRPYRawContainer>
-							</Metaclasses>
-						</IPropertySubject>
-						
-					</IRPYRawContainer>
-				</Subjects>
-			</IPropertyContainer>
-			</_properties>
-			<m_type type="a">201</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ISysMLPort</_hm2Class>
-					<_hid type="a">GUID 5782befe-b7af-4a8e-8674-17cf43e23796</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s">GUID 5d704ac5-65a7-4986-ac11-43cd6f532480</m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_str type="a">mara</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nVerticalSpacing type="a">-19</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">0</m_drawBehavior>
-			<m_transform type="a">-1.43177e-05 -9.84211 4.30488 -3.27342e-05 -167.89 1427.11 </m_transform>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_AdditionalLabel type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nVerticalSpacing type="a">-29</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_AdditionalLabel>
-			<m_position type="a">4 0 0  0 73  68 73  68 0  </m_position>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_SubType type="a">0</m_SubType>
-			<m_providedInterfaceLabel type="p">
-				<CGIText type="e">
+					<m_str type="a">IB_Commandes_Tapis</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -3882,12 +3659,12 @@ return capteurs;</_bodyData>
 			</m_requiredInterfaceLabel>
 		</CGIPortConnector>
 		<CGIObjectLink type="e">
-			<_id type="a">GUID f0626f7b-2d85-41f1-bd0a-9a25053abf71</_id>
+			<_id type="a">GUID 7df5c650-5e93-4719-9356-15be146a99be</_id>
 			<m_type type="a">80</m_type>
 			<m_pModelObject type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IObjectLink</_hm2Class>
-					<_hid type="a">GUID 806beea0-ea9a-426d-b759-abe2fb14e4ca</_hid>
+					<_hid type="a">GUID 302dc809-e4bc-43dd-9b5a-f47acc45b6b7</_hid>
 				</IHandle>
 			</m_pModelObject>
 			<m_pParent type="s"></m_pParent>
@@ -3910,14 +3687,14 @@ return capteurs;</_bodyData>
 			</m_name>
 			<m_drawBehavior type="a">4096</m_drawBehavior>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_pSource type="s">GUID 4dc2f815-12e3-42fa-9cb8-227d08b2cd79</m_pSource>
+			<m_pSource type="s">GUID d7956395-3bf3-43bf-aeff-5981b643cef0</m_pSource>
 			<m_sourceType type="a">'F'</m_sourceType>
-			<m_pTarget type="s">GUID d213b716-5d91-414f-844c-215bbb0daa2a</m_pTarget>
+			<m_pTarget type="s">GUID 8e1c0c01-b001-4761-8f4c-eedb6c2a82c0</m_pTarget>
 			<m_targetType type="a">'T'</m_targetType>
 			<m_direction type="a">' '</m_direction>
 			<m_rpn type="p">
 				<CGIText type="e">
-					<m_str type="a">itsMaquetteTapis_itsControleurTapis_0</m_str>
+					<m_str type="a">itsControleurTapis_itsMaquetteTapis</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -3932,7 +3709,7 @@ return capteurs;</_bodyData>
 					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_rpn>
-			<m_arrow type="a">2 756 240  756 540  </m_arrow>
+			<m_arrow type="a">2 754 510  754 283  </m_arrow>
 			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
 			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
 			<m_line_style type="a">2</m_line_style>
@@ -4097,8 +3874,8 @@ return capteurs;</_bodyData>
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.5.2025::9:42:44</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.5.2025::9:42:44</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:55:5</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:55:5</_modifiedTime>
 			<_toLink type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IPart</_hm2Class>
@@ -4131,9 +3908,9 @@ return capteurs;</_bodyData>
 			</_fromPort>
 		</IObjectLink>
 		<IObjectLink type="e">
-			<_id type="a">GUID 558c63c3-f882-43d0-8448-8b4ff18a63d2</_id>
+			<_id type="a">GUID 302dc809-e4bc-43dd-9b5a-f47acc45b6b7</_id>
 			<_myState type="a">10240</_myState>
-			<_name type="a">itsMaquetteTapis_itsControleurTapis</_name>
+			<_name type="a">itsControleurTapis_itsMaquetteTapis</_name>
 			<Stereotypes type="c">
 				<IRPYRawContainer type="e">
 					
@@ -4147,18 +3924,18 @@ return capteurs;</_bodyData>
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:13:46</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:13:46</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:38:9</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:38:9</_modifiedTime>
 			<_toLink type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IPart</_hm2Class>
-					<_hid type="a">GUID 873ac939-286e-4531-a650-1a80be2da3de</_hid>
+					<_hid type="a">GUID 48e6d316-4144-4251-968f-f1a647e7b0df</_hid>
 				</IHandle>
 			</_toLink>
 			<_fromLink type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IPart</_hm2Class>
-					<_hid type="a">GUID 48e6d316-4144-4251-968f-f1a647e7b0df</_hid>
+					<_hid type="a">GUID 873ac939-286e-4531-a650-1a80be2da3de</_hid>
 				</IHandle>
 			</_fromLink>
 			<_instantiates type="r">
@@ -4169,64 +3946,14 @@ return capteurs;</_bodyData>
 			<_end2Multiplicity type="a">1</_end2Multiplicity>
 			<_toPort type="r">
 				<IHandle type="e">
-					<_hm2Class type="a">ISysMLPort</_hm2Class>
-					<_hid type="a">GUID 318230e3-a2a9-4c5a-90ca-a552f3e2a7e8</_hid>
+					<_hm2Class type="a">IPort</_hm2Class>
+					<_hid type="a">GUID 3e31e95b-f4fe-4152-99a4-8a83a4503240</_hid>
 				</IHandle>
 			</_toPort>
 			<_fromPort type="r">
 				<IHandle type="e">
-					<_hm2Class type="a">ISysMLPort</_hm2Class>
-					<_hid type="a">GUID cc5a79ed-657d-4b4a-9c15-efca7d6937b7</_hid>
-				</IHandle>
-			</_fromPort>
-		</IObjectLink>
-		<IObjectLink type="e">
-			<_id type="a">GUID 806beea0-ea9a-426d-b759-abe2fb14e4ca</_id>
-			<_myState type="a">10240</_myState>
-			<_name type="a">itsMaquetteTapis_itsControleurTapis_0</_name>
-			<Stereotypes type="c">
-				<IRPYRawContainer type="e">
-					
-						<IHandle type="e">
-							<_hm2Class type="a">IStereotype</_hm2Class>
-							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
-							<_hsubsystem type="a">SysML::Blocks</_hsubsystem>
-							<_hname type="a">connector</_hname>
-							<_hid type="a">GUID af0f57c0-ca41-456e-87cc-be8bf10a1c55</_hid>
-						</IHandle>
-					
-				</IRPYRawContainer>
-			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:47:25</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:47:25</_modifiedTime>
-			<_toLink type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">IPart</_hm2Class>
-					<_hid type="a">GUID 873ac939-286e-4531-a650-1a80be2da3de</_hid>
-				</IHandle>
-			</_toLink>
-			<_fromLink type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">IPart</_hm2Class>
-					<_hid type="a">GUID 48e6d316-4144-4251-968f-f1a647e7b0df</_hid>
-				</IHandle>
-			</_fromLink>
-			<_instantiates type="r">
-				<IMetaLinkHandle type="e">
-				</IMetaLinkHandle>
-			</_instantiates>
-			<_end1Multiplicity type="a">1</_end1Multiplicity>
-			<_end2Multiplicity type="a">1</_end2Multiplicity>
-			<_toPort type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ISysMLPort</_hm2Class>
-					<_hid type="a">GUID 5782befe-b7af-4a8e-8674-17cf43e23796</_hid>
-				</IHandle>
-			</_toPort>
-			<_fromPort type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ISysMLPort</_hm2Class>
-					<_hid type="a">GUID b2a424af-b4fa-4ce6-920d-e9be83be69e2</_hid>
+					<_hm2Class type="a">IPort</_hm2Class>
+					<_hid type="a">GUID f754760b-80a6-454e-af01-600bffa74820</_hid>
 				</IHandle>
 			</_fromPort>
 		</IObjectLink>
@@ -6873,7 +6600,7 @@ unsigned char commande=0x01;%0D
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:56</_modifiedTimeWeak>
+			<_modifiedTimeWeak type="a">12.15.2026::16:4:19</_modifiedTimeWeak>
 			<_theMainDiagram type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IDiagram</_hm2Class>
@@ -6881,9 +6608,9 @@ unsigned char commande=0x01;%0D
 					<_hid type="a">GUID 4903a4bc-edca-4525-a9ce-d72b31d19091</_hid>
 				</IHandle>
 			</_theMainDiagram>
-			<_modifiedTime type="a">12.15.2026::14:47:11</_modifiedTime>
-			<_lastID type="a">25</_lastID>
-			<weakCGTime type="a">12.15.2026::14:49:56</weakCGTime>
+			<_modifiedTime type="a">12.15.2026::16:4:19</_modifiedTime>
+			<_lastID type="a">29</_lastID>
+			<weakCGTime type="a">12.15.2026::16:4:19</weakCGTime>
 			<strongCGTime type="a">12.4.2025::23:46:17</strongCGTime>
 			<_itsStateChart type="r">
 				<IHandle type="e">
@@ -6894,12 +6621,14 @@ unsigned char commande=0x01;%0D
 			<_classModifier type="a">Unspecified</_classModifier>
 			<AggregatesList type="e">
 				<value>GUID c9387cfa-d1f8-4e7b-ba2f-c68a25d6ac1d</value>
-				<value>GUID cc5a79ed-657d-4b4a-9c15-efca7d6937b7</value>
 				<value>GUID d0e28a96-8ab3-4c90-a30d-04e2c6fa3c31</value>
-				<value>GUID b2a424af-b4fa-4ce6-920d-e9be83be69e2</value>
+				<value>GUID e642e563-bb95-4ecc-be92-9bf7b83f9db3</value>
+				<value>GUID 3e31e95b-f4fe-4152-99a4-8a83a4503240</value>
 				<value>GUID d7248037-0d03-482a-8e74-172a5dea7b98</value>
 				<value>GUID a0c1766e-435e-43d7-990a-add1bab34a3b</value>
 				<value>GUID b3cf17c5-ff1c-47a8-aa21-44348c0ae943</value>
+				<value>GUID 7b8702e2-ab43-4529-b5e1-7f969e6f6a6d</value>
+				<value>GUID 947f7685-0be5-4063-986a-0789aed6c037</value>
 				<value>GUID affff3fd-1b3a-4203-aca1-9d8d456dbdef</value>
 				<value>GUID 9628e984-da7e-4df2-b9d4-10994749767c</value>
 				<value>GUID 79b6784d-0ef3-475b-80bb-3da5cc57da7d</value>
@@ -6942,39 +6671,6 @@ unsigned char commande=0x01;%0D
 			</_inverse>
 			<_reversed type="a">1</_reversed>
 		</IPort>
-		<ISysMLPort type="e">
-			<_id type="a">GUID cc5a79ed-657d-4b4a-9c15-efca7d6937b7</_id>
-			<_myState type="a">8192</_myState>
-			<_name type="a">mava</_name>
-			<Stereotypes type="c">
-				<IRPYRawContainer type="e">
-					
-						<IHandle type="e">
-							<_hm2Class type="a">IStereotype</_hm2Class>
-							<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
-							<_hname type="a">flowPort</_hname>
-							<_hid type="a">GUID e38cbf02-1c06-464c-927e-6e2c6c764315</_hid>
-						</IHandle>
-					
-				</IRPYRawContainer>
-			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:34:5</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:34:5</_modifiedTime>
-			<_multiplicity type="a">1</_multiplicity>
-			<_otherClass type="r">
-				<IClassifierHandle type="e">
-					<_hm2Class type="a">IType</_hm2Class>
-					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
-					<_hname type="a">int</_hname>
-					<_hid type="a">GUID 6024c6ab-fe9e-402e-954f-27aca6d3b5e4</_hid>
-				</IClassifierHandle>
-			</_otherClass>
-			<_inverse type="r">
-				<IHandle type="e">
-				</IHandle>
-			</_inverse>
-			<_direction type="a">In</_direction>
-		</ISysMLPort>
 		<IPort type="e">
 			<_id type="a">GUID d0e28a96-8ab3-4c90-a30d-04e2c6fa3c31</_id>
 			<_myState type="a">10240</_myState>
@@ -7020,39 +6716,72 @@ unsigned char commande=0x01;%0D
 			</IClass>
 			</_implicitClass>
 		</IPort>
-		<ISysMLPort type="e">
-			<_id type="a">GUID b2a424af-b4fa-4ce6-920d-e9be83be69e2</_id>
+		<IPort type="e">
+			<_id type="a">GUID e642e563-bb95-4ecc-be92-9bf7b83f9db3</_id>
 			<_myState type="a">8192</_myState>
-			<_name type="a">mara</_name>
+			<_name type="a">proxyport_26</_name>
 			<Stereotypes type="c">
 				<IRPYRawContainer type="e">
 					
 						<IHandle type="e">
 							<_hm2Class type="a">IStereotype</_hm2Class>
-							<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
-							<_hname type="a">flowPort</_hname>
-							<_hid type="a">GUID e38cbf02-1c06-464c-927e-6e2c6c764315</_hid>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::PortsAndFlows</_hsubsystem>
+							<_hname type="a">proxyPort</_hname>
+							<_hid type="a">GUID b04e5e63-f5d7-4e3d-8000-2e07f5be4e8a</_hid>
 						</IHandle>
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:47:11</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:47:11</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::14:54:28</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::14:54:28</_modifiedTime>
 			<_multiplicity type="a">1</_multiplicity>
 			<_otherClass type="r">
 				<IClassifierHandle type="e">
-					<_hm2Class type="a">IType</_hm2Class>
-					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
-					<_hname type="a">int</_hname>
-					<_hid type="a">GUID 6024c6ab-fe9e-402e-954f-27aca6d3b5e4</_hid>
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+					<_hsubsystem type="a">SysML::Common</_hsubsystem>
+					<_hname type="a">StubInterfaceBlock</_hname>
+					<_hid type="a">GUID f88d3e88-dcfa-434d-a824-071d77aa3bd7</_hid>
 				</IClassifierHandle>
 			</_otherClass>
 			<_inverse type="r">
 				<IHandle type="e">
 				</IHandle>
 			</_inverse>
-			<_direction type="a">InOut</_direction>
-		</ISysMLPort>
+		</IPort>
+		<IPort type="e">
+			<_id type="a">GUID 3e31e95b-f4fe-4152-99a4-8a83a4503240</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">p_commande_tapis</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::PortsAndFlows</_hsubsystem>
+							<_hname type="a">proxyPort</_hname>
+							<_hid type="a">GUID b04e5e63-f5d7-4e3d-8000-2e07f5be4e8a</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.15.2026::16:4:19</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:4:19</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID fa3e3dff-d720-42bd-b66c-07e1740995d5</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_behavioral type="a">1</_behavioral>
+		</IPort>
 		<IPrimitiveOperation type="e">
 			<_id type="a">GUID d7248037-0d03-482a-8e74-172a5dea7b98</_id>
 			<_myState type="a">8192</_myState>
@@ -7129,6 +6858,40 @@ unsigned char commande=0x01;%0D
 				<IHandle type="e">
 					<_hm2Class type="a">IEvent</_hm2Class>
 					<_hid type="a">GUID a2ee770c-db33-4210-8988-3d48bc0582aa</_hid>
+				</IHandle>
+			</_event>
+		</IReception>
+		<IReception type="e">
+			<_id type="a">GUID 7b8702e2-ab43-4529-b5e1-7f969e6f6a6d</_id>
+			<_myState type="a">8192</_myState>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_event type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEvent</_hm2Class>
+					<_hid type="a">GUID 400309fd-a8c9-4b63-8cbb-9a05572c3f36</_hid>
+				</IHandle>
+			</_event>
+		</IReception>
+		<IReception type="e">
+			<_id type="a">GUID 947f7685-0be5-4063-986a-0789aed6c037</_id>
+			<_myState type="a">8192</_myState>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_event type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEvent</_hm2Class>
+					<_hid type="a">GUID 646526fc-bed4-441f-9c36-ab0c1ad174b1</_hid>
 				</IHandle>
 			</_event>
 		</IReception>
@@ -7384,10 +7147,10 @@ unsigned char commande=0x01;%0D
 			<_id type="a">GUID 1551e4cb-0110-45b4-82a2-f05ba941eddd</_id>
 			<_myState type="a">10240</_myState>
 			<_name type="a">statechart_0</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:56</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:56</_modifiedTime>
-			<_lastID type="a">14</_lastID>
-			<weakCGTime type="a">12.15.2026::14:49:56</weakCGTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:54:30</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:54:30</_modifiedTime>
+			<_lastID type="a">16</_lastID>
+			<weakCGTime type="a">12.15.2026::15:54:30</weakCGTime>
 			<strongCGTime type="a">12.4.2025::23:46:17</strongCGTime>
 			<_itsStateChart type="r">
 				<IHandle type="e">
@@ -7395,7 +7158,7 @@ unsigned char commande=0x01;%0D
 			</_itsStateChart>
 			<_classModifier type="a">Unspecified</_classModifier>
 			<_defNumber type="a">9</_defNumber>
-			<_version type="a">12.15.2026::15:49:56</_version>
+			<_version type="a">12.15.2026::16:54:30</_version>
 			<_baseVersion type="a">1.2.1990::0:0:0</_baseVersion>
 			<_diagram type="s">GUID d817ff6f-35cc-439a-9cc7-a54992fcde99</_diagram>
 			<AggregatesList type="e">
@@ -7406,11 +7169,9 @@ unsigned char commande=0x01;%0D
 				<value>GUID 6fd17095-e34f-4323-b624-cf1ded9fd6b9</value>
 				<value>GUID 96992d91-bb36-4338-bff6-eb454bcfef93</value>
 				<value>GUID 487c3670-e632-48c1-b25b-8c40fed4e7a5</value>
-				<value>GUID 440389b8-9a41-41ee-8d55-d7e2b850c899</value>
-				<value>GUID f6831e34-9941-48c5-8304-eaceb6153bd1</value>
-				<value>GUID c49e89a1-5b9f-433d-980b-1d55693928d3</value>
-				<value>GUID 503bd2bb-cbf4-454b-990a-05dc1313ae3d</value>
 				<value>GUID a781ffc1-5ad1-4ac9-8da1-f0de8b8e5e6b</value>
+				<value>GUID 5c8e495a-41e5-4f5a-bf84-e44fa9d3b814</value>
+				<value>GUID 2aab7b81-4c87-4d40-8feb-b6886e08ebbe</value>
 				<value>GUID 62137bb9-0cbd-491d-a953-29bb7b649705</value>
 				<value>GUID a2574e60-979a-45b0-93d0-4e6e67284fad</value>
 				<value>GUID 05ba883c-931f-4429-aa9d-a7a42f65be26</value>
@@ -7419,8 +7180,6 @@ unsigned char commande=0x01;%0D
 				<value>GUID 1326be67-6cbe-4573-9204-0380ea7880fc</value>
 				<value>GUID 58139859-7514-4127-a6fb-91afda3e3965</value>
 				<value>GUID a2846507-9b66-4ddc-8f55-04ba46770231</value>
-				<value>GUID 33e5f91a-f80f-46be-bc49-af872d99a68f</value>
-				<value>GUID aa14bafd-8b8c-418f-8444-ec71dbfa4ad4</value>
 				<value>GUID d817ff6f-35cc-439a-9cc7-a54992fcde99</value>
 			</AggregatesList>
 		</IStateChart>
@@ -7643,144 +7402,6 @@ capteurs = p_maq_sim.read_capteurs();</_body>
 			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
 			<_body type="a">p_maq_sim.disconnect();</_body>
 		</IAction>
-		<ITransition type="e">
-			<_id type="a">GUID 440389b8-9a41-41ee-8d55-d7e2b850c899</_id>
-			<_myState type="a">2048</_myState>
-			<_name type="a">transition_9</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:39</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:39</_modifiedTime>
-			<_itsTarget type="s">GUID aa14bafd-8b8c-418f-8444-ec71dbfa4ad4</_itsTarget>
-			<_staticReaction type="a">0</_staticReaction>
-			<_itsSource type="s">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_itsSource>
-			<AggregatesList type="e">
-				<value>GUID 0460074a-558f-4154-bfbb-ec8a14cfc1cb</value>
-			</AggregatesList>
-		</ITransition>
-		<ILabel type="e">
-			<_id type="a">GUID 0460074a-558f-4154-bfbb-ec8a14cfc1cb</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:42:11</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:42:11</_modifiedTime>
-			<AggregatesList type="e">
-				<value>GUID 1c8c1d09-d4ac-4546-9b01-feec1871c772</value>
-				<value>GUID d85b1022-158f-4e04-ac93-8839d5238290</value>
-				<value>GUID a223690b-297c-4888-958a-c3aea825a362</value>
-			</AggregatesList>
-		</ILabel>
-		<IInterfaceItemTrigger type="e">
-			<_id type="a">GUID 1c8c1d09-d4ac-4546-9b01-feec1871c772</_id>
-			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
-			<_body type="a">chMava </_body>
-			<_itsInterfaceItem type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">IEvent</_hm2Class>
-					<_hid type="a">GUID 6ca1547f-594a-41fd-9bd3-42cd0f2a4c72</_hid>
-				</IHandle>
-			</_itsInterfaceItem>
-		</IInterfaceItemTrigger>
-		<IGuard type="e">
-			<_id type="a">GUID d85b1022-158f-4e04-ac93-8839d5238290</_id>
-			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
-			<_body type="a">mava == 1</_body>
-		</IGuard>
-		<IAction type="e">
-			<_id type="a">GUID a223690b-297c-4888-958a-c3aea825a362</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:31:24</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:31:24</_modifiedTime>
-			<_body type="a">commandes.mava = 1;%0D
-commandes.mara = 0;</_body>
-		</IAction>
-		<ITransition type="e">
-			<_id type="a">GUID f6831e34-9941-48c5-8304-eaceb6153bd1</_id>
-			<_myState type="a">2048</_myState>
-			<_name type="a">transition_10</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:32</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:32</_modifiedTime>
-			<_itsTarget type="s">GUID 33e5f91a-f80f-46be-bc49-af872d99a68f</_itsTarget>
-			<_staticReaction type="a">0</_staticReaction>
-			<_itsSource type="s">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_itsSource>
-			<AggregatesList type="e">
-				<value>GUID 9ef71917-ea9d-47c4-aa8b-8a7b2ba2f000</value>
-			</AggregatesList>
-		</ITransition>
-		<ILabel type="e">
-			<_id type="a">GUID 9ef71917-ea9d-47c4-aa8b-8a7b2ba2f000</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:41:59</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:41:59</_modifiedTime>
-			<AggregatesList type="e">
-				<value>GUID 43a9e06c-03cd-46e1-a374-5dfd38444318</value>
-				<value>GUID 76607f09-78ce-4290-83c0-88234b23813f</value>
-				<value>GUID bf716c5c-eb36-4672-aa37-a787f6d5b131</value>
-			</AggregatesList>
-		</ILabel>
-		<IInterfaceItemTrigger type="e">
-			<_id type="a">GUID 43a9e06c-03cd-46e1-a374-5dfd38444318</_id>
-			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
-			<_body type="a">chMara </_body>
-			<_itsInterfaceItem type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">IEvent</_hm2Class>
-					<_hid type="a">GUID a2ee770c-db33-4210-8988-3d48bc0582aa</_hid>
-				</IHandle>
-			</_itsInterfaceItem>
-		</IInterfaceItemTrigger>
-		<IGuard type="e">
-			<_id type="a">GUID 76607f09-78ce-4290-83c0-88234b23813f</_id>
-			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
-			<_body type="a">mara == 1</_body>
-		</IGuard>
-		<IAction type="e">
-			<_id type="a">GUID bf716c5c-eb36-4672-aa37-a787f6d5b131</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:31:57</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:31:57</_modifiedTime>
-			<_body type="a">commandes.mara = 1;%0D
-commandes.mava = 0;</_body>
-		</IAction>
-		<ITransition type="e">
-			<_id type="a">GUID c49e89a1-5b9f-433d-980b-1d55693928d3</_id>
-			<_myState type="a">2048</_myState>
-			<_name type="a">transition_11</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:43</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:43</_modifiedTime>
-			<_itsTarget type="s">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_itsTarget>
-			<_staticReaction type="a">0</_staticReaction>
-			<_itsSource type="s">GUID 33e5f91a-f80f-46be-bc49-af872d99a68f</_itsSource>
-			<AggregatesList type="e">
-				<value>GUID 7e5cf938-4ac0-4ca7-ad33-b2a931f36ff9</value>
-			</AggregatesList>
-		</ITransition>
-		<ILabel type="e">
-			<_id type="a">GUID 7e5cf938-4ac0-4ca7-ad33-b2a931f36ff9</_id>
-			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
-			<_itsTrigger>NULL</_itsTrigger>
-			<_itsGuard>NULL</_itsGuard>
-			<_itsAction>NULL</_itsAction>
-		</ILabel>
-		<ITransition type="e">
-			<_id type="a">GUID 503bd2bb-cbf4-454b-990a-05dc1313ae3d</_id>
-			<_myState type="a">2048</_myState>
-			<_name type="a">transition_12</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:47</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:47</_modifiedTime>
-			<_itsTarget type="s">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_itsTarget>
-			<_staticReaction type="a">0</_staticReaction>
-			<_itsSource type="s">GUID aa14bafd-8b8c-418f-8444-ec71dbfa4ad4</_itsSource>
-			<AggregatesList type="e">
-				<value>GUID c8d94585-737c-451c-b69e-33d3dd40db64</value>
-			</AggregatesList>
-		</ITransition>
-		<ILabel type="e">
-			<_id type="a">GUID c8d94585-737c-451c-b69e-33d3dd40db64</_id>
-			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
-			<_itsTrigger>NULL</_itsTrigger>
-			<_itsGuard>NULL</_itsGuard>
-			<_itsAction>NULL</_itsAction>
-		</ILabel>
 		<IDefaultDrvdTrans type="e">
 			<_id type="a">GUID a781ffc1-5ad1-4ac9-8da1-f0de8b8e5e6b</_id>
 			<_myState type="a">2048</_myState>
@@ -7803,6 +7424,90 @@ commandes.mava = 0;</_body>
 			<_itsGuard>NULL</_itsGuard>
 			<_itsAction>NULL</_itsAction>
 		</ILabel>
+		<ITransition type="e">
+			<_id type="a">GUID 5c8e495a-41e5-4f5a-bf84-e44fa9d3b814</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">transition_14</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::15:54:9</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:54:9</_modifiedTime>
+			<_itsTarget type="s">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_itsTarget>
+			<_staticReaction type="a">0</_staticReaction>
+			<_itsSource type="s">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_itsSource>
+			<AggregatesList type="e">
+				<value>GUID cf5fbb04-0d8c-47cd-a41f-f536761728e4</value>
+			</AggregatesList>
+		</ITransition>
+		<ILabel type="e">
+			<_id type="a">GUID cf5fbb04-0d8c-47cd-a41f-f536761728e4</_id>
+			<_modifiedTimeWeak type="a">12.15.2026::15:54:9</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:54:9</_modifiedTime>
+			<_itsGuard>NULL</_itsGuard>
+			<AggregatesList type="e">
+				<value>GUID 132f9023-9fe9-4344-a2c3-5f8539532e64</value>
+				<value>GUID 5cd25329-2bb4-4288-b4aa-ba2583b41e85</value>
+			</AggregatesList>
+		</ILabel>
+		<IInterfaceItemTrigger type="e">
+			<_id type="a">GUID 132f9023-9fe9-4344-a2c3-5f8539532e64</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_body type="a">ev_avancer_A</_body>
+			<_itsInterfaceItem type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEvent</_hm2Class>
+					<_hid type="a">GUID 400309fd-a8c9-4b63-8cbb-9a05572c3f36</_hid>
+				</IHandle>
+			</_itsInterfaceItem>
+		</IInterfaceItemTrigger>
+		<IAction type="e">
+			<_id type="a">GUID 5cd25329-2bb4-4288-b4aa-ba2583b41e85</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_body type="a">commandes.mava=1;%0D
+commandes.mara=0;</_body>
+		</IAction>
+		<ITransition type="e">
+			<_id type="a">GUID 2aab7b81-4c87-4d40-8feb-b6886e08ebbe</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">transition_15</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::15:54:30</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:54:30</_modifiedTime>
+			<_itsTarget type="s">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_itsTarget>
+			<_staticReaction type="a">0</_staticReaction>
+			<_itsSource type="s">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_itsSource>
+			<AggregatesList type="e">
+				<value>GUID 23c1ad38-d707-496d-818a-46d8eaa11d2f</value>
+			</AggregatesList>
+		</ITransition>
+		<ILabel type="e">
+			<_id type="a">GUID 23c1ad38-d707-496d-818a-46d8eaa11d2f</_id>
+			<_modifiedTimeWeak type="a">12.15.2026::15:54:30</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:54:30</_modifiedTime>
+			<_itsGuard>NULL</_itsGuard>
+			<AggregatesList type="e">
+				<value>GUID bc514f9b-9da1-4e6c-98c9-30a145325c07</value>
+				<value>GUID 62fa7643-7b02-4596-94e3-c056e43aa875</value>
+			</AggregatesList>
+		</ILabel>
+		<IInterfaceItemTrigger type="e">
+			<_id type="a">GUID bc514f9b-9da1-4e6c-98c9-30a145325c07</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_body type="a">ev_reculer_A</_body>
+			<_itsInterfaceItem type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEvent</_hm2Class>
+					<_hid type="a">GUID 646526fc-bed4-441f-9c36-ab0c1ad174b1</_hid>
+				</IHandle>
+			</_itsInterfaceItem>
+		</IInterfaceItemTrigger>
+		<IAction type="e">
+			<_id type="a">GUID 62fa7643-7b02-4596-94e3-c056e43aa875</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_body type="a">commandes.mava=0;%0D
+commandes.mara=1;</_body>
+		</IAction>
 		<IState type="e">
 			<_id type="a">GUID 62137bb9-0cbd-491d-a953-29bb7b649705</_id>
 			<_modifiedTimeWeak type="a">12.15.2026::13:54:39</_modifiedTimeWeak>
@@ -7865,8 +7570,8 @@ commandes.mava = 0;</_body>
 			<_id type="a">GUID 58139859-7514-4127-a6fb-91afda3e3965</_id>
 			<_myState type="a">2048</_myState>
 			<_name type="a">state_5</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:56</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:56</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:53:7</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:53:7</_modifiedTime>
 			<_parent type="s">GUID 03cfb6f8-bbaf-4bf2-886f-2ec04e45d664</_parent>
 			<_defaultTrans type="s">GUID a781ffc1-5ad1-4ac9-8da1-f0de8b8e5e6b</_defaultTrans>
 		</IState>
@@ -7874,26 +7579,8 @@ commandes.mava = 0;</_body>
 			<_id type="a">GUID a2846507-9b66-4ddc-8f55-04ba46770231</_id>
 			<_name type="a">send_command</_name>
 			<_displayName type="a">send_command</_displayName>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:56</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:56</_modifiedTime>
-			<_parent type="s">GUID 58139859-7514-4127-a6fb-91afda3e3965</_parent>
-			<_defaultTrans type="s"></_defaultTrans>
-		</IState>
-		<IState type="e">
-			<_id type="a">GUID 33e5f91a-f80f-46be-bc49-af872d99a68f</_id>
-			<_myState type="a">2048</_myState>
-			<_name type="a">state_7</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:43</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:43</_modifiedTime>
-			<_parent type="s">GUID 58139859-7514-4127-a6fb-91afda3e3965</_parent>
-			<_defaultTrans type="s"></_defaultTrans>
-		</IState>
-		<IState type="e">
-			<_id type="a">GUID aa14bafd-8b8c-418f-8444-ec71dbfa4ad4</_id>
-			<_myState type="a">2048</_myState>
-			<_name type="a">state_8</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:47</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:47</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:54:16</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:54:16</_modifiedTime>
 			<_parent type="s">GUID 58139859-7514-4127-a6fb-91afda3e3965</_parent>
 			<_defaultTrans type="s"></_defaultTrans>
 		</IState>
@@ -8058,9 +7745,9 @@ commandes.mava = 0;</_body>
 			</IPropertyContainer>
 			</_properties>
 			<_name type="a">statechartdiagram_0</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:49:29</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:49:56</_modifiedTime>
-			<_lastModifiedTime type="a">12.15.2026::14:49:56</_lastModifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:53:1</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:54:16</_modifiedTime>
+			<_lastModifiedTime type="a">12.15.2026::15:54:30</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -8097,7 +7784,7 @@ commandes.mava = 0;</_body>
 			</m_name>
 			<m_drawBehavior type="a">4096</m_drawBehavior>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<elementList type="a">23</elementList>
+			<elementList type="a">19</elementList>
 			
 			<m_access type="a">'Z'</m_access>
 			<m_modified type="a">'N'</m_modified>
@@ -8130,13 +7817,9 @@ commandes.mava = 0;</_body>
 				<value>GUID ca60bec7-953e-4745-bb9c-fceb4be3c770</value>
 				<value>GUID e9f65c42-b814-414d-ac38-567ac5b60fb3</value>
 				<value>GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</value>
-				<value>GUID 2da6feec-d8bb-4314-9141-576d7399380e</value>
-				<value>GUID fd86ea6a-56ff-4e6e-b194-83d10e37f72f</value>
-				<value>GUID 220b0520-73e9-4e71-809d-86c2aec7360e</value>
-				<value>GUID ccf4680c-2b8e-40d4-ac5a-8f7e7a957823</value>
-				<value>GUID 96d445d5-69b6-46e6-a9a0-5653b9450821</value>
-				<value>GUID 93911a65-5bac-4f56-ae60-3cddb605511f</value>
 				<value>GUID aa8e1b47-c478-4b14-82d2-383ad676191b</value>
+				<value>GUID 029ce055-560e-47fe-adc4-e2aa6a8d5693</value>
+				<value>GUID fb16ce86-b5c3-4611-b361-4dcb1eed53cf</value>
 			</AggregatesList>
 		</CGIStateChart>
 		<CGIState type="e">
@@ -9367,436 +9050,6 @@ capteurs = p_maq_sim.read_capteurs();</m_str>
 			<m_pDefaultComponentRelation type="s"></m_pDefaultComponentRelation>
 		</CGIState>
 		<CGITrans type="e">
-			<_id type="a">GUID 2da6feec-d8bb-4314-9141-576d7399380e</_id>
-			<_properties type="p"><IPropertyContainer type="e">
-				<Subjects type="c">
-					<IRPYRawContainer type="e">
-						<IPropertySubject type="e">
-							<_Name type="a">Format</_Name>
-							<Metaclasses type="c">
-								<IRPYRawContainer type="e">
-									<IPropertyMetaclass type="e">
-										<_Name type="a">Transition</_Name>
-										<Properties type="c">
-											<IRPYRawContainer type="e">
-												<IProperty type="e">
-													<_Name type="a">Font.Underline</_Name>
-													<_Value type="a">0</_Value>
-													<_Type type="a">Int</_Type>
-												</IProperty>
-												
-											</IRPYRawContainer>
-										</Properties>
-									</IPropertyMetaclass>
-									
-								</IRPYRawContainer>
-							</Metaclasses>
-						</IPropertySubject>
-						
-					</IRPYRawContainer>
-				</Subjects>
-			</IPropertyContainer>
-			</_properties>
-			<m_type type="a">28</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ITransition</_hm2Class>
-					<_hid type="a">GUID 440389b8-9a41-41ee-8d55-d7e2b850c899</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s"></m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">4096</m_drawBehavior>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_pSource type="s">GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</m_pSource>
-			<m_sourceType type="a">'F'</m_sourceType>
-			<m_pTarget type="s">GUID ccf4680c-2b8e-40d4-ac5a-8f7e7a957823</m_pTarget>
-			<m_targetType type="a">'T'</m_targetType>
-			<m_direction type="a">' '</m_direction>
-			<m_rpn type="p">
-				<CGIText type="e">
-					<m_str type="a">chMava[mava == 1]/commandes.mava = 1;%0D
-commandes.mara = 0;</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">4 -120 -5  154 -5  154 9  -120 9  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_transform type="a">1 0 0 1 383 714 </m_transform>
-					<m_nHorizontalSpacing type="a">-122</m_nHorizontalSpacing>
-					<m_nVerticalSpacing type="a">-3</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_rpn>
-			<m_arrow type="a">1 287 671  </m_arrow>
-			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
-			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
-			<m_line_style type="a">2</m_line_style>
-			<m_SourcePort type="a">197 0 </m_SourcePort>
-			<m_TargetPort type="a">0 424 </m_TargetPort>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_bShowName type="a">1</m_bShowName>
-		</CGITrans>
-		<CGITrans type="e">
-			<_id type="a">GUID fd86ea6a-56ff-4e6e-b194-83d10e37f72f</_id>
-			<_properties type="p"><IPropertyContainer type="e">
-				<Subjects type="c">
-					<IRPYRawContainer type="e">
-						<IPropertySubject type="e">
-							<_Name type="a">Format</_Name>
-							<Metaclasses type="c">
-								<IRPYRawContainer type="e">
-									<IPropertyMetaclass type="e">
-										<_Name type="a">Transition</_Name>
-										<Properties type="c">
-											<IRPYRawContainer type="e">
-												<IProperty type="e">
-													<_Name type="a">Font.Underline</_Name>
-													<_Value type="a">0</_Value>
-													<_Type type="a">Int</_Type>
-												</IProperty>
-												
-											</IRPYRawContainer>
-										</Properties>
-									</IPropertyMetaclass>
-									
-								</IRPYRawContainer>
-							</Metaclasses>
-						</IPropertySubject>
-						
-					</IRPYRawContainer>
-				</Subjects>
-			</IPropertyContainer>
-			</_properties>
-			<m_type type="a">28</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ITransition</_hm2Class>
-					<_hid type="a">GUID f6831e34-9941-48c5-8304-eaceb6153bd1</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s"></m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">4096</m_drawBehavior>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_pSource type="s">GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</m_pSource>
-			<m_sourceType type="a">'F'</m_sourceType>
-			<m_pTarget type="s">GUID 220b0520-73e9-4e71-809d-86c2aec7360e</m_pTarget>
-			<m_targetType type="a">'T'</m_targetType>
-			<m_direction type="a">' '</m_direction>
-			<m_rpn type="p">
-				<CGIText type="e">
-					<m_str type="a">chMara[mara == 1]/commandes.mara = 1;%0D
-commandes.mava = 0;</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">4 -119 -5  140 -5  140 9  -119 9  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_transform type="a">1 0 0 1 374 645 </m_transform>
-					<m_nHorizontalSpacing type="a">-127</m_nHorizontalSpacing>
-					<m_nVerticalSpacing type="a">-3</m_nVerticalSpacing>
-					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_rpn>
-			<m_arrow type="a">1 255 585  </m_arrow>
-			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
-			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
-			<m_line_style type="a">2</m_line_style>
-			<m_SourcePort type="a">76 0 </m_SourcePort>
-			<m_TargetPort type="a">0 565 </m_TargetPort>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_bShowName type="a">1</m_bShowName>
-		</CGITrans>
-		<CGIState type="e">
-			<_id type="a">GUID 220b0520-73e9-4e71-809d-86c2aec7360e</_id>
-			<m_type type="a">8</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">IState</_hm2Class>
-					<_hid type="a">GUID 33e5f91a-f80f-46be-bc49-af872d99a68f</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s">GUID e9f65c42-b814-414d-ac38-567ac5b60fb3</m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_str type="a">state_7</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">4104</m_drawBehavior>
-			<m_transform type="a">0.135593 0 0 0.0351367 558.977 609.575 </m_transform>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_AdditionalLabel type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_AdditionalLabel>
-			<m_polygon type="a">4 0 0  0 1060  1096 1060  1096 0  </m_polygon>
-			<m_nNameFormat type="a">0</m_nNameFormat>
-			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
-			<nAndLineCount type="a">0</nAndLineCount>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_pDefaultComponentRelation type="s"></m_pDefaultComponentRelation>
-		</CGIState>
-		<CGIState type="e">
-			<_id type="a">GUID ccf4680c-2b8e-40d4-ac5a-8f7e7a957823</_id>
-			<m_type type="a">8</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">IState</_hm2Class>
-					<_hid type="a">GUID aa14bafd-8b8c-418f-8444-ec71dbfa4ad4</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s">GUID e9f65c42-b814-414d-ac38-567ac5b60fb3</m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_str type="a">state_8</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">4104</m_drawBehavior>
-			<m_transform type="a">0.126348 0 0 0.0351367 555.6 721.309 </m_transform>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_AdditionalLabel type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_AdditionalLabel>
-			<m_polygon type="a">4 0 0  0 1060  1096 1060  1096 0  </m_polygon>
-			<m_nNameFormat type="a">0</m_nNameFormat>
-			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
-			<nAndLineCount type="a">0</nAndLineCount>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_pDefaultComponentRelation type="s"></m_pDefaultComponentRelation>
-		</CGIState>
-		<CGITrans type="e">
-			<_id type="a">GUID 96d445d5-69b6-46e6-a9a0-5653b9450821</_id>
-			<m_type type="a">28</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ITransition</_hm2Class>
-					<_hid type="a">GUID c49e89a1-5b9f-433d-980b-1d55693928d3</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s"></m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">4096</m_drawBehavior>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_pSource type="s">GUID 220b0520-73e9-4e71-809d-86c2aec7360e</m_pSource>
-			<m_sourceType type="a">'F'</m_sourceType>
-			<m_pTarget type="s">GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</m_pTarget>
-			<m_targetType type="a">'T'</m_targetType>
-			<m_direction type="a">' '</m_direction>
-			<m_rpn type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_rpn>
-			<m_arrow type="a">1 500 579  </m_arrow>
-			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
-			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
-			<m_line_style type="a">2</m_line_style>
-			<m_SourcePort type="a">1096 353 </m_SourcePort>
-			<m_TargetPort type="a">1005 0 </m_TargetPort>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_bShowName type="a">1</m_bShowName>
-		</CGITrans>
-		<CGITrans type="e">
-			<_id type="a">GUID 93911a65-5bac-4f56-ae60-3cddb605511f</_id>
-			<m_type type="a">28</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ITransition</_hm2Class>
-					<_hid type="a">GUID 503bd2bb-cbf4-454b-990a-05dc1313ae3d</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s"></m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">4096</m_drawBehavior>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_pSource type="s">GUID ccf4680c-2b8e-40d4-ac5a-8f7e7a957823</m_pSource>
-			<m_sourceType type="a">'F'</m_sourceType>
-			<m_pTarget type="s">GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</m_pTarget>
-			<m_targetType type="a">'T'</m_targetType>
-			<m_direction type="a">' '</m_direction>
-			<m_rpn type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_rpn>
-			<m_arrow type="a">2 449 733  439 733  </m_arrow>
-			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
-			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
-			<m_line_style type="a">2</m_line_style>
-			<m_SourcePort type="a">962 1060 </m_SourcePort>
-			<m_TargetPort type="a">774 0 </m_TargetPort>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_bShowName type="a">1</m_bShowName>
-		</CGITrans>
-		<CGITrans type="e">
 			<_id type="a">GUID aa8e1b47-c478-4b14-82d2-383ad676191b</_id>
 			<m_type type="a">29</m_type>
 			<m_pModelObject type="r">
@@ -9850,6 +9103,137 @@ commandes.mava = 0;</m_str>
 			<m_line_style type="a">1</m_line_style>
 			<m_SourcePort type="a">194 893 </m_SourcePort>
 			<m_TargetPort type="a">0 521 </m_TargetPort>
+			<m_pInheritsFrom type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_pInheritsFrom>
+			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
+			<m_bShowName type="a">1</m_bShowName>
+		</CGITrans>
+		<CGITrans type="e">
+			<_id type="a">GUID 029ce055-560e-47fe-adc4-e2aa6a8d5693</_id>
+			<m_type type="a">28</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ITransition</_hm2Class>
+					<_hid type="a">GUID 5c8e495a-41e5-4f5a-bf84-e44fa9d3b814</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4096</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_str type="a">ev_avancer_A/commandes.mava=1;%0D
+commandes.mara=0;</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">4 -6 -9  195 -9  195 19  -6 19  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_transform type="a">1 0 0 1 272 692 </m_transform>
+					<m_nHorizontalSpacing type="a">-13</m_nHorizontalSpacing>
+					<m_nVerticalSpacing type="a">-37</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_arrow type="a">2 251 735  306 735  </m_arrow>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">61 0 </m_SourcePort>
+			<m_TargetPort type="a">269 0 </m_TargetPort>
+			<m_pInheritsFrom type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_pInheritsFrom>
+			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
+			<m_bShowName type="a">1</m_bShowName>
+		</CGITrans>
+		<CGITrans type="e">
+			<_id type="a">GUID fb16ce86-b5c3-4611-b361-4dcb1eed53cf</_id>
+			<m_type type="a">28</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ITransition</_hm2Class>
+					<_hid type="a">GUID 2aab7b81-4c87-4d40-8feb-b6886e08ebbe</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4096</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID 3be7eb51-e6a7-44ea-9de4-d7a1d49e78ad</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_str type="a">ev_reculer_A/commandes.mava=0;%0D
+commandes.mara=1;</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_arrow type="a">2 402 743  467 743  </m_arrow>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">633 0 </m_SourcePort>
+			<m_TargetPort type="a">880 0 </m_TargetPort>
 			<m_pInheritsFrom type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -10358,7 +9742,7 @@ unsigned char commande=0x01;%0D
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:47:20</_modifiedTimeWeak>
+			<_modifiedTimeWeak type="a">12.15.2026::16:8:55</_modifiedTimeWeak>
 			<_theMainDiagram type="r">
 				<IHandle type="e">
 					<_hm2Class type="a">IDiagram</_hm2Class>
@@ -10366,9 +9750,9 @@ unsigned char commande=0x01;%0D
 					<_hid type="a">GUID 4903a4bc-edca-4525-a9ce-d72b31d19091</_hid>
 				</IHandle>
 			</_theMainDiagram>
-			<_modifiedTime type="a">12.15.2026::14:47:20</_modifiedTime>
-			<_lastID type="a">7</_lastID>
-			<weakCGTime type="a">12.15.2026::14:47:20</weakCGTime>
+			<_modifiedTime type="a">12.15.2026::16:3:36</_modifiedTime>
+			<_lastID type="a">10</_lastID>
+			<weakCGTime type="a">12.15.2026::16:8:55</weakCGTime>
 			<strongCGTime type="a">12.15.2026::14:15:7</strongCGTime>
 			<Operations type="c">
 				<IRPYRawContainer type="e">
@@ -10386,79 +9770,90 @@ unsigned char commande=0x01;%0D
 			</Associations>
 			<_classModifier type="a">Unspecified</_classModifier>
 			<AggregatesList type="e">
-				<value>GUID 318230e3-a2a9-4c5a-90ca-a552f3e2a7e8</value>
-				<value>GUID 5782befe-b7af-4a8e-8674-17cf43e23796</value>
+				<value>GUID 03a79e7b-1e08-4a98-98ff-7995d5a7f88c</value>
+				<value>GUID f754760b-80a6-454e-af01-600bffa74820</value>
 				<value>GUID 827b8fce-17a2-4249-ae04-77addb513447</value>
 				<value>GUID 6ff1b983-4a1d-460c-899d-4eadec617a5c</value>
 				<value>GUID a88fc0d8-7952-4444-aba0-bf6c60b0f4b6</value>
 			</AggregatesList>
 		</IClass>
-		<ISysMLPort type="e">
-			<_id type="a">GUID 318230e3-a2a9-4c5a-90ca-a552f3e2a7e8</_id>
-			<_myState type="a">8192</_myState>
-			<_name type="a">mava</_name>
-			<Stereotypes type="c">
-				<IRPYRawContainer type="e">
-					
-						<IHandle type="e">
-							<_hm2Class type="a">IStereotype</_hm2Class>
-							<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
-							<_hname type="a">flowPort</_hname>
-							<_hid type="a">GUID e38cbf02-1c06-464c-927e-6e2c6c764315</_hid>
-						</IHandle>
-					
-				</IRPYRawContainer>
-			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:33:53</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:33:53</_modifiedTime>
+		<IPort type="e">
+			<_id type="a">GUID 03a79e7b-1e08-4a98-98ff-7995d5a7f88c</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">port_7</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::15:15:27</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:15:27</_modifiedTime>
 			<_multiplicity type="a">1</_multiplicity>
 			<_otherClass type="r">
 				<IClassifierHandle type="e">
-					<_hm2Class type="a">IType</_hm2Class>
-					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
-					<_hname type="a">int</_hname>
-					<_hid type="a">GUID 6024c6ab-fe9e-402e-954f-27aca6d3b5e4</_hid>
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 041f9216-169e-4741-abb3-feee6bfc7cee</_hid>
 				</IClassifierHandle>
 			</_otherClass>
 			<_inverse type="r">
 				<IHandle type="e">
 				</IHandle>
 			</_inverse>
-			<_direction type="a">Out</_direction>
-		</ISysMLPort>
-		<ISysMLPort type="e">
-			<_id type="a">GUID 5782befe-b7af-4a8e-8674-17cf43e23796</_id>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 041f9216-169e-4741-abb3-feee6bfc7cee</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">port_7_implicitContract</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+								<_hname type="a">Interface</_hname>
+								<_hid type="a">GUID 2a7b8a63-f54f-4379-bab0-02800a5084e1</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">12.15.2026::15:15:27</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.15.2026::15:15:27</_modifiedTime>
+				<weakCGTime type="a">12.15.2026::15:15:27</weakCGTime>
+				<strongCGTime type="a">12.15.2026::15:15:27</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+			</IClass>
+			</_implicitClass>
+		</IPort>
+		<IPort type="e">
+			<_id type="a">GUID f754760b-80a6-454e-af01-600bffa74820</_id>
 			<_myState type="a">8192</_myState>
-			<_name type="a">mara</_name>
+			<_name type="a">p_commande_tapis</_name>
 			<Stereotypes type="c">
 				<IRPYRawContainer type="e">
 					
 						<IHandle type="e">
 							<_hm2Class type="a">IStereotype</_hm2Class>
-							<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
-							<_hname type="a">flowPort</_hname>
-							<_hid type="a">GUID e38cbf02-1c06-464c-927e-6e2c6c764315</_hid>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::PortsAndFlows</_hsubsystem>
+							<_hname type="a">proxyPort</_hname>
+							<_hid type="a">GUID b04e5e63-f5d7-4e3d-8000-2e07f5be4e8a</_hid>
 						</IHandle>
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.15.2026::14:47:20</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:47:20</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::16:3:36</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:3:36</_modifiedTime>
 			<_multiplicity type="a">1</_multiplicity>
 			<_otherClass type="r">
 				<IClassifierHandle type="e">
-					<_hm2Class type="a">IType</_hm2Class>
-					<_hsubsystem type="a">PredefinedTypesCpp</_hsubsystem>
-					<_hname type="a">int</_hname>
-					<_hid type="a">GUID 6024c6ab-fe9e-402e-954f-27aca6d3b5e4</_hid>
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID fa3e3dff-d720-42bd-b66c-07e1740995d5</_hid>
 				</IClassifierHandle>
 			</_otherClass>
 			<_inverse type="r">
 				<IHandle type="e">
 				</IHandle>
 			</_inverse>
-			<_direction type="a">InOut</_direction>
-		</ISysMLPort>
+			<_reversed type="a">1</_reversed>
+		</IPort>
 		<IAttribute type="e">
 			<_id type="a">GUID 827b8fce-17a2-4249-ae04-77addb513447</_id>
 			<_myState type="a">8192</_myState>
@@ -10529,27 +9924,29 @@ unsigned char commande=0x01;%0D
 			<_id type="a">GUID a88fc0d8-7952-4444-aba0-bf6c60b0f4b6</_id>
 			<_myState type="a">10240</_myState>
 			<_name type="a">statechart_4</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:41:27</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:41:27</_modifiedTime>
-			<_lastID type="a">5</_lastID>
-			<weakCGTime type="a">12.15.2026::14:41:27</weakCGTime>
+			<_modifiedTimeWeak type="a">12.15.2026::16:8:55</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:8:55</_modifiedTime>
+			<_lastID type="a">7</_lastID>
+			<weakCGTime type="a">12.15.2026::16:8:55</weakCGTime>
 			<strongCGTime type="a">12.15.2026::14:15:7</strongCGTime>
 			<_itsStateChart type="r">
 				<IHandle type="e">
 				</IHandle>
 			</_itsStateChart>
 			<_classModifier type="a">Unspecified</_classModifier>
-			<_defNumber type="a">2</_defNumber>
-			<_version type="a">12.15.2026::15:41:27</_version>
+			<_defNumber type="a">3</_defNumber>
+			<_version type="a">12.15.2026::17:9:6</_version>
 			<_baseVersion type="a">1.1.1970::1:0:0</_baseVersion>
 			<_diagram type="s">GUID 3ca01511-302d-4102-bc52-78114e5a4d1a</_diagram>
 			<AggregatesList type="e">
 				<value>GUID ac46377e-ac4d-4d1d-b438-4a765f02302a</value>
-				<value>GUID a373f1ec-74e6-4f6c-b850-679e6b75b13c</value>
 				<value>GUID e0670018-7b28-4de8-b93b-b81d3686fb9d</value>
+				<value>GUID bd237686-522a-4416-82d8-a8a081058ae4</value>
+				<value>GUID 2ae924a7-78b9-4e01-a610-7778df8c600d</value>
 				<value>GUID ab5f8808-ad38-4f4b-8815-3e3e82d75269</value>
 				<value>GUID 7380b98f-4a5b-40e4-ac7d-67ecb329e87d</value>
 				<value>GUID 3bee4649-68f9-4289-bda7-7a96691cf999</value>
+				<value>GUID 984d51fd-d9c4-4428-b50a-581a6062a32b</value>
 				<value>GUID 3ca01511-302d-4102-bc52-78114e5a4d1a</value>
 			</AggregatesList>
 		</IStateChart>
@@ -10576,41 +9973,11 @@ unsigned char commande=0x01;%0D
 			<_itsAction>NULL</_itsAction>
 		</ILabel>
 		<ITransition type="e">
-			<_id type="a">GUID a373f1ec-74e6-4f6c-b850-679e6b75b13c</_id>
-			<_myState type="a">2048</_myState>
-			<_name type="a">transition_3</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:33:26</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:33:26</_modifiedTime>
-			<_itsTarget type="s">GUID 3bee4649-68f9-4289-bda7-7a96691cf999</_itsTarget>
-			<_staticReaction type="a">0</_staticReaction>
-			<_itsSource type="s">GUID 7380b98f-4a5b-40e4-ac7d-67ecb329e87d</_itsSource>
-			<AggregatesList type="e">
-				<value>GUID dfad6b46-65d0-4355-8f1a-720d190eeab6</value>
-			</AggregatesList>
-		</ITransition>
-		<ILabel type="e">
-			<_id type="a">GUID dfad6b46-65d0-4355-8f1a-720d190eeab6</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:33:26</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:33:26</_modifiedTime>
-			<_itsGuard>NULL</_itsGuard>
-			<_itsAction>NULL</_itsAction>
-			<AggregatesList type="e">
-				<value>GUID 04eb898a-4e02-44e0-b3eb-9f83ca35226f</value>
-			</AggregatesList>
-		</ILabel>
-		<ITimeout type="e">
-			<_id type="a">GUID 04eb898a-4e02-44e0-b3eb-9f83ca35226f</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:33:26</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:33:26</_modifiedTime>
-			<_body type="a">tm(3000)</_body>
-			<_time type="a">3000</_time>
-		</ITimeout>
-		<ITransition type="e">
 			<_id type="a">GUID e0670018-7b28-4de8-b93b-b81d3686fb9d</_id>
 			<_myState type="a">2048</_myState>
 			<_name type="a">transition_4</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:40:26</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:40:26</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::16:6:25</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:6:25</_modifiedTime>
 			<_itsTarget type="s">GUID 7380b98f-4a5b-40e4-ac7d-67ecb329e87d</_itsTarget>
 			<_staticReaction type="a">0</_staticReaction>
 			<_itsSource type="s">GUID 3bee4649-68f9-4289-bda7-7a96691cf999</_itsSource>
@@ -10620,8 +9987,8 @@ unsigned char commande=0x01;%0D
 		</ITransition>
 		<ILabel type="e">
 			<_id type="a">GUID c2198379-d835-4d65-81cb-c1b9eb94256e</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:40:26</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:40:26</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::16:6:25</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:6:25</_modifiedTime>
 			<_itsGuard>NULL</_itsGuard>
 			<_itsAction>NULL</_itsAction>
 			<AggregatesList type="e">
@@ -10630,49 +9997,106 @@ unsigned char commande=0x01;%0D
 		</ILabel>
 		<ITimeout type="e">
 			<_id type="a">GUID d59c8175-5910-4b8d-83da-ff88ee6cb041</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:40:26</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:40:26</_modifiedTime>
-			<_body type="a">tm(3000)</_body>
-			<_time type="a">3000</_time>
+			<_modifiedTimeWeak type="a">12.15.2026::16:6:25</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:6:25</_modifiedTime>
+			<_body type="a">tm(5000)</_body>
+			<_time type="a">5000</_time>
 		</ITimeout>
+		<ITransition type="e">
+			<_id type="a">GUID bd237686-522a-4416-82d8-a8a081058ae4</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">transition_5</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::16:6:19</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:6:19</_modifiedTime>
+			<_itsTarget type="s">GUID 3bee4649-68f9-4289-bda7-7a96691cf999</_itsTarget>
+			<_staticReaction type="a">0</_staticReaction>
+			<_itsSource type="s">GUID 984d51fd-d9c4-4428-b50a-581a6062a32b</_itsSource>
+			<AggregatesList type="e">
+				<value>GUID 567ad7f4-3901-4358-a75d-5858d62a6a53</value>
+			</AggregatesList>
+		</ITransition>
+		<ILabel type="e">
+			<_id type="a">GUID 567ad7f4-3901-4358-a75d-5858d62a6a53</_id>
+			<_modifiedTimeWeak type="a">12.15.2026::16:6:19</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:6:19</_modifiedTime>
+			<_itsGuard>NULL</_itsGuard>
+			<_itsAction>NULL</_itsAction>
+			<AggregatesList type="e">
+				<value>GUID 1e79b0e6-448f-4738-a724-3ef8b20d8af4</value>
+			</AggregatesList>
+		</ILabel>
+		<ITimeout type="e">
+			<_id type="a">GUID 1e79b0e6-448f-4738-a724-3ef8b20d8af4</_id>
+			<_modifiedTimeWeak type="a">12.15.2026::16:6:19</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:6:19</_modifiedTime>
+			<_body type="a">tm(5000)</_body>
+			<_time type="a">5000</_time>
+		</ITimeout>
+		<ITransition type="e">
+			<_id type="a">GUID 2ae924a7-78b9-4e01-a610-7778df8c600d</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">transition_6</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::16:8:55</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:8:55</_modifiedTime>
+			<_itsTarget type="s">GUID 984d51fd-d9c4-4428-b50a-581a6062a32b</_itsTarget>
+			<_staticReaction type="a">0</_staticReaction>
+			<_itsSource type="s">GUID 7380b98f-4a5b-40e4-ac7d-67ecb329e87d</_itsSource>
+			<AggregatesList type="e">
+				<value>GUID 8d0cba9f-118f-4f1e-af5b-51596799d62e</value>
+			</AggregatesList>
+		</ITransition>
+		<ILabel type="e">
+			<_id type="a">GUID 8d0cba9f-118f-4f1e-af5b-51596799d62e</_id>
+			<_modifiedTimeWeak type="a">12.15.2026::16:8:55</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:8:55</_modifiedTime>
+			<_itsTrigger>NULL</_itsTrigger>
+			<_itsGuard>NULL</_itsGuard>
+			<_itsAction>NULL</_itsAction>
+		</ILabel>
 		<IState type="e">
 			<_id type="a">GUID ab5f8808-ad38-4f4b-8815-3e3e82d75269</_id>
-			<_modifiedTimeWeak type="a">12.15.2026::14:15:28</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:15:28</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:43:35</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:43:35</_modifiedTime>
 			<_parent type="s"></_parent>
 			<_defaultTrans type="s">GUID ac46377e-ac4d-4d1d-b438-4a765f02302a</_defaultTrans>
 		</IState>
 		<IState type="e">
 			<_id type="a">GUID 7380b98f-4a5b-40e4-ac7d-67ecb329e87d</_id>
 			<_name type="a">idle</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:41:27</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:41:27</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::16:7:38</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:7:38</_modifiedTime>
 			<_parent type="s">GUID ab5f8808-ad38-4f4b-8815-3e3e82d75269</_parent>
 			<_defaultTrans type="s"></_defaultTrans>
-			<_entryAction type="p"><IAction type="e">
-				<_id type="a">GUID 110b0bf5-1d15-4783-808c-cd4ae2ec8895</_id>
-				<_myState type="a">4096</_myState>
-				<_modifiedTimeWeak type="a">12.15.2026::14:41:27</_modifiedTimeWeak>
-				<_modifiedTime type="a">12.15.2026::14:41:27</_modifiedTime>
-				<_body type="a">setMara(1);%0D
-setMava(0);</_body>
-			</IAction>
-			</_entryAction>
 		</IState>
 		<IState type="e">
 			<_id type="a">GUID 3bee4649-68f9-4289-bda7-7a96691cf999</_id>
-			<_name type="a">move</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:41:12</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:41:12</_modifiedTime>
+			<_name type="a">backward</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::15:57:1</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:57:1</_modifiedTime>
 			<_parent type="s">GUID ab5f8808-ad38-4f4b-8815-3e3e82d75269</_parent>
 			<_defaultTrans type="s"></_defaultTrans>
 			<_entryAction type="p"><IAction type="e">
 				<_id type="a">GUID 9da03742-9830-4599-9604-5c5d92fa729e</_id>
 				<_myState type="a">4096</_myState>
-				<_modifiedTimeWeak type="a">12.15.2026::14:41:12</_modifiedTimeWeak>
-				<_modifiedTime type="a">12.15.2026::14:41:12</_modifiedTime>
-				<_body type="a">setMava(1);%0D
-setMara(0);</_body>
+				<_modifiedTimeWeak type="a">12.15.2026::15:57:1</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.15.2026::15:57:1</_modifiedTime>
+				<_body type="a">OUT_PORT(p_commande_tapis)-&gt;GEN(ev_reculer_A);</_body>
+			</IAction>
+			</_entryAction>
+		</IState>
+		<IState type="e">
+			<_id type="a">GUID 984d51fd-d9c4-4428-b50a-581a6062a32b</_id>
+			<_name type="a">forward</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::16:7:38</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:7:38</_modifiedTime>
+			<_parent type="s">GUID ab5f8808-ad38-4f4b-8815-3e3e82d75269</_parent>
+			<_defaultTrans type="s"></_defaultTrans>
+			<_entryAction type="p"><IAction type="e">
+				<_id type="a">GUID ad8bf36f-dd3e-403d-8b1f-a985694dbb65</_id>
+				<_myState type="a">4096</_myState>
+				<_modifiedTimeWeak type="a">12.15.2026::15:56:41</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.15.2026::15:56:41</_modifiedTime>
+				<_body type="a">OUT_PORT(p_commande_tapis)-&gt;GEN(ev_avancer_A);</_body>
 			</IAction>
 			</_entryAction>
 		</IState>
@@ -10815,9 +10239,9 @@ setMara(0);</_body>
 			</IPropertyContainer>
 			</_properties>
 			<_name type="a">statechartdiagram_0</_name>
-			<_modifiedTimeWeak type="a">12.15.2026::14:33:26</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.15.2026::14:19:32</_modifiedTime>
-			<_lastModifiedTime type="a">12.15.2026::14:41:27</_lastModifiedTime>
+			<_modifiedTimeWeak type="a">12.15.2026::15:39:54</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::16:7:38</_modifiedTime>
+			<_lastModifiedTime type="a">12.15.2026::16:9:6</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -10854,7 +10278,7 @@ setMara(0);</_body>
 			</m_name>
 			<m_drawBehavior type="a">4096</m_drawBehavior>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<elementList type="a">7</elementList>
+			<elementList type="a">9</elementList>
 			
 			<m_access type="a">'Z'</m_access>
 			<m_modified type="a">'N'</m_modified>
@@ -10876,8 +10300,10 @@ setMara(0);</_body>
 				<value>GUID 1a9a0e7e-65e2-4e5c-b581-2fe8dcab4d24</value>
 				<value>GUID d5e50ece-d9ee-41c4-bca3-4b002cac5f45</value>
 				<value>GUID 41bcb04d-4fc4-49d6-9109-d91e56574ffc</value>
-				<value>GUID 866e1bd0-6a1b-4b22-90b1-d197e2c58ea1</value>
 				<value>GUID 2ef094f9-a24b-4bde-96f3-9124ba92c569</value>
+				<value>GUID 695d139b-b707-45ed-a30b-3631f4213b0b</value>
+				<value>GUID 81df1f0c-8bd5-4b83-8e0a-ae8f0806f0c1</value>
+				<value>GUID 75713a22-a6f6-4d11-bede-bff478394fd3</value>
 			</AggregatesList>
 		</CGIStateChart>
 		<CGIState type="e">
@@ -11083,8 +10509,7 @@ setMara(0);</_body>
 			<m_polygon type="a">4 0 0  0 1060  1096 1060  1096 0  </m_polygon>
 			<m_nNameFormat type="a">0</m_nNameFormat>
 			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
-			<frameset type="a">&lt;frameset rows=100%25&gt;
-&lt;frame name=ReactionsListCompartment&gt;</frameset>
+			<frameset type="a">&lt;frameset rows=&gt;</frameset>
 			<nAndLineCount type="a">0</nAndLineCount>
 			<m_pInheritsFrom type="r">
 				<IHandle type="e">
@@ -11102,8 +10527,6 @@ setMara(0);</_body>
 			<m_displayOption type="a">All</m_displayOption>
 			<m_bShowInherited type="a">0</m_bShowInherited>
 			<m_bOrdered type="a">0</m_bOrdered>
-			<_itemValueOfFontPropertiesMapCount type="a">1</_itemValueOfFontPropertiesMapCount>
-			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
 		</CGICompartment>
 		<CGITrans type="e">
 			<_id type="a">GUID d5e50ece-d9ee-41c4-bca3-4b002cac5f45</_id>
@@ -11172,6 +10595,28 @@ setMara(0);</_body>
 				<Subjects type="c">
 					<IRPYRawContainer type="e">
 						<IPropertySubject type="e">
+							<_Name type="a">Format</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">State</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Underline</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+						<IPropertySubject type="e">
 							<_Name type="a">StatechartDiagram</_Name>
 							<Metaclasses type="c">
 								<IRPYRawContainer type="e">
@@ -11207,7 +10652,7 @@ setMara(0);</_body>
 			<m_pParent type="s">GUID 7ce1e0dd-a43e-41a5-a55f-0c299fe0e1ed</m_pParent>
 			<m_name type="p">
 				<CGIText type="e">
-					<m_str type="a">move</m_str>
+					<m_str type="a">backward</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -11223,7 +10668,7 @@ setMara(0);</_body>
 				</CGIText>
 			</m_name>
 			<m_drawBehavior type="a">4104</m_drawBehavior>
-			<m_transform type="a">0.135949 0 0 0.0641509 104 226 </m_transform>
+			<m_transform type="a">0.135949 0 0 0.0641509 40 258 </m_transform>
 			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
 			<m_AdditionalLabel type="p">
 				<CGIText type="e">
@@ -11267,68 +10712,6 @@ setMara(0);</_body>
 			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
 		</CGICompartment>
 		<CGITrans type="e">
-			<_id type="a">GUID 866e1bd0-6a1b-4b22-90b1-d197e2c58ea1</_id>
-			<m_type type="a">28</m_type>
-			<m_pModelObject type="r">
-				<IHandle type="e">
-					<_hm2Class type="a">ITransition</_hm2Class>
-					<_hid type="a">GUID a373f1ec-74e6-4f6c-b850-679e6b75b13c</_hid>
-				</IHandle>
-			</m_pModelObject>
-			<m_pParent type="s"></m_pParent>
-			<m_name type="p">
-				<CGIText type="e">
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_name>
-			<m_drawBehavior type="a">4096</m_drawBehavior>
-			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
-			<m_pSource type="s">GUID 1a9a0e7e-65e2-4e5c-b581-2fe8dcab4d24</m_pSource>
-			<m_sourceType type="a">'F'</m_sourceType>
-			<m_pTarget type="s">GUID 41bcb04d-4fc4-49d6-9109-d91e56574ffc</m_pTarget>
-			<m_targetType type="a">'T'</m_targetType>
-			<m_direction type="a">' '</m_direction>
-			<m_rpn type="p">
-				<CGIText type="e">
-					<m_str type="a">tm(3000)</m_str>
-					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
-					<m_color type="p">
-						<IColor type="e">
-							<m_fgColor type="a">0</m_fgColor>
-							<m_bgColor type="a">0</m_bgColor>
-							<m_bgFlag type="a">0</m_bgFlag>
-						</IColor>
-					</m_color>
-					<m_position type="a">1 0 0  </m_position>
-					<m_nIdent type="a">0</m_nIdent>
-					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
-					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
-				</CGIText>
-			</m_rpn>
-			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
-			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
-			<m_line_style type="a">2</m_line_style>
-			<m_SourcePort type="a">903 1060 </m_SourcePort>
-			<m_TargetPort type="a">861 0 </m_TargetPort>
-			<m_pInheritsFrom type="r">
-				<IHandle type="e">
-				</IHandle>
-			</m_pInheritsFrom>
-			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
-			<m_bShowName type="a">1</m_bShowName>
-		</CGITrans>
-		<CGITrans type="e">
 			<_id type="a">GUID 2ef094f9-a24b-4bde-96f3-9124ba92c569</_id>
 			<m_type type="a">28</m_type>
 			<m_pModelObject type="r">
@@ -11363,7 +10746,217 @@ setMara(0);</_body>
 			<m_direction type="a">' '</m_direction>
 			<m_rpn type="p">
 				<CGIText type="e">
-					<m_str type="a">tm(3000)</m_str>
+					<m_str type="a">tm(5000)</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">4 -27 -6  29 -6  29 8  -27 8  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">1</m_bImplicitSetRectPoints>
+					<m_transform type="a">1 0 0 1.5 83 210 </m_transform>
+					<m_nHorizontalSpacing type="a">-82</m_nHorizontalSpacing>
+					<m_nVerticalSpacing type="a">3</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_arrow type="a">2 159 213  121 213  </m_arrow>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">875 0 </m_SourcePort>
+			<m_TargetPort type="a">131 1060 </m_TargetPort>
+			<m_pInheritsFrom type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_pInheritsFrom>
+			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
+			<m_bShowName type="a">1</m_bShowName>
+		</CGITrans>
+		<CGIState type="e">
+			<_id type="a">GUID 695d139b-b707-45ed-a30b-3631f4213b0b</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">Format</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">State</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Underline</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+						<IPropertySubject type="e">
+							<_Name type="a">StatechartDiagram</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">State</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">ShowReactions</_Name>
+													<_Value type="a">True</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">8</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IState</_hm2Class>
+					<_hid type="a">GUID 984d51fd-d9c4-4428-b50a-581a6062a32b</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 7ce1e0dd-a43e-41a5-a55f-0c299fe0e1ed</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">forward</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_transform type="a">0.129562 0 0 0.0641509 368 274 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 0  0 1060  1096 1060  1096 0  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<frameset type="a">&lt;frameset rows=100%25&gt;
+&lt;frame name=ReactionsListCompartment&gt;</frameset>
+			<nAndLineCount type="a">0</nAndLineCount>
+			<m_pInheritsFrom type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_pInheritsFrom>
+			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
+			<m_pDefaultComponentRelation type="s"></m_pDefaultComponentRelation>
+			<AggregatesList type="e">
+				<value>GUID 441f3634-2a58-443b-bf49-c33d1cf75db9</value>
+			</AggregatesList>
+		</CGIState>
+		<CGICompartment type="e">
+			<_id type="a">GUID 441f3634-2a58-443b-bf49-c33d1cf75db9</_id>
+			<m_name type="a">Reactions</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">1</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 8 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGITrans type="e">
+			<_id type="a">GUID 81df1f0c-8bd5-4b83-8e0a-ae8f0806f0c1</_id>
+			<m_type type="a">28</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ITransition</_hm2Class>
+					<_hid type="a">GUID bd237686-522a-4416-82d8-a8a081058ae4</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4096</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID 695d139b-b707-45ed-a30b-3631f4213b0b</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID 41bcb04d-4fc4-49d6-9109-d91e56574ffc</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_str type="a">tm(5000)</m_str>
 					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
 					<m_color type="p">
 						<IColor type="e">
@@ -11378,11 +10971,12 @@ setMara(0);</_body>
 					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
 				</CGIText>
 			</m_rpn>
+			<m_arrow type="a">3 420 358  228 358  228 281  </m_arrow>
 			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
 			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
 			<m_line_style type="a">2</m_line_style>
-			<m_SourcePort type="a">125 0 </m_SourcePort>
-			<m_TargetPort type="a">131 1060 </m_TargetPort>
+			<m_SourcePort type="a">401 1060 </m_SourcePort>
+			<m_TargetPort type="a">1096 359 </m_TargetPort>
 			<m_pInheritsFrom type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -11390,6 +10984,190 @@ setMara(0);</_body>
 			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
 			<m_bShowName type="a">1</m_bShowName>
 		</CGITrans>
+		<CGITrans type="e">
+			<_id type="a">GUID 75713a22-a6f6-4d11-bede-bff478394fd3</_id>
+			<m_type type="a">28</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ITransition</_hm2Class>
+					<_hid type="a">GUID 2ae924a7-78b9-4e01-a610-7778df8c600d</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4096</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID 1a9a0e7e-65e2-4e5c-b581-2fe8dcab4d24</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID 695d139b-b707-45ed-a30b-3631f4213b0b</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_arrow type="a">1 417 135  </m_arrow>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">1096 369 </m_SourcePort>
+			<m_TargetPort type="a">378 0 </m_TargetPort>
+			<m_pInheritsFrom type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_pInheritsFrom>
+			<m_nInheritanceMask type="a">0</m_nInheritanceMask>
+			<m_bShowName type="a">1</m_bShowName>
+		</CGITrans>
+		<IClass type="e">
+			<_id type="a">GUID fa3e3dff-d720-42bd-b66c-07e1740995d5</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IB_Commandes_Tapis</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::PortsAndFlows</_hsubsystem>
+							<_hname type="a">interfaceBlock</_hname>
+							<_hid type="a">GUID b2944aa1-daf4-4596-9707-d7ae5b2f2976</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.5.2025::10:11:38</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:25:55</_modifiedTime>
+			<weakCGTime type="a">12.15.2026::15:25:55</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID d4090c37-cf9c-4197-a3ec-c69c8b3fdc5c</value>
+				<value>GUID 76edb6a6-2e88-4a10-a2ad-23c56537229f</value>
+				<value>GUID 78d39e9e-2ff7-4acc-a869-b59831e4b445</value>
+			</AggregatesList>
+		</IClass>
+		<IReception type="e">
+			<_id type="a">GUID d4090c37-cf9c-4197-a3ec-c69c8b3fdc5c</_id>
+			<_myState type="a">8192</_myState>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::PortsAndFlows</_hsubsystem>
+							<_hname type="a">directedFeature</_hname>
+							<_hid type="a">GUID da9c8b9b-a98c-4009-a5ad-d98c020e0ced</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.15.2026::15:25:19</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:25:19</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_event type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEvent</_hm2Class>
+					<_hid type="a">GUID 400309fd-a8c9-4b63-8cbb-9a05572c3f36</_hid>
+				</IHandle>
+			</_event>
+		</IReception>
+		<IReception type="e">
+			<_id type="a">GUID 76edb6a6-2e88-4a10-a2ad-23c56537229f</_id>
+			<_myState type="a">8192</_myState>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::PortsAndFlows</_hsubsystem>
+							<_hname type="a">directedFeature</_hname>
+							<_hid type="a">GUID da9c8b9b-a98c-4009-a5ad-d98c020e0ced</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.15.2026::15:25:52</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:25:52</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_event type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEvent</_hm2Class>
+					<_hid type="a">GUID 646526fc-bed4-441f-9c36-ab0c1ad174b1</_hid>
+				</IHandle>
+			</_event>
+		</IReception>
+		<IReception type="e">
+			<_id type="a">GUID 78d39e9e-2ff7-4acc-a869-b59831e4b445</_id>
+			<_myState type="a">8192</_myState>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">$OMROOT\Profiles\SysML\SysMLProfile_rpy\SysML.sbs</_hfilename>
+							<_hsubsystem type="a">SysML::PortsAndFlows</_hsubsystem>
+							<_hname type="a">directedFeature</_hname>
+							<_hid type="a">GUID da9c8b9b-a98c-4009-a5ad-d98c020e0ced</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.15.2026::15:25:55</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:25:55</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_event type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEvent</_hm2Class>
+					<_hid type="a">GUID 42c8b915-8c5e-41fb-86c9-7132e691ba4d</_hid>
+				</IHandle>
+			</_event>
+		</IReception>
 		<IEvent type="e">
 			<_id type="a">GUID 5771a1d7-2c62-42cc-8afe-a162b0b86b5e</_id>
 			<_myState type="a">8192</_myState>
@@ -11420,6 +11198,42 @@ setMara(0);</_body>
 			<_name type="a">chMara</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
 			<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+		</IEvent>
+		<IEvent type="e">
+			<_id type="a">GUID 400309fd-a8c9-4b63-8cbb-9a05572c3f36</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">ev_avancer_A</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::15:18:2</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:18:2</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+		</IEvent>
+		<IEvent type="e">
+			<_id type="a">GUID 646526fc-bed4-441f-9c36-ab0c1ad174b1</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">ev_reculer_A</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::15:18:12</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:18:12</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+		</IEvent>
+		<IEvent type="e">
+			<_id type="a">GUID 42c8b915-8c5e-41fb-86c9-7132e691ba4d</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">ev_stop_A</_name>
+			<_modifiedTimeWeak type="a">12.15.2026::15:18:21</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.15.2026::15:18:21</_modifiedTime>
 			<_virtual type="a">0</_virtual>
 			<Args type="c">
 				<IRPYRawContainer type="e">
