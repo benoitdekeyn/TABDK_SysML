@@ -41,7 +41,6 @@ CodesGeneres/
 *.mak
 *.obj
 *.o
-*.exe
 *.ilk
 *.pdb
 *.dll
